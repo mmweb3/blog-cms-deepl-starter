@@ -1,0 +1,94 @@
+title: 0iq Marketing | AEO agency in Nice, France
+meta: >-
+  0iq Marketing is an AEO agency in Nice, France. We get local businesses,
+  crypto projects and online businesses recommended by ChatGPT, Claude, Gemini
+  and Google AI.
+h1: Your next customer won't Google you. They'll ask AI.
+lede: Get your service or product recommended by
+engines:
+  - name: ChatGPT
+    icon: chatgpt
+  - name: Claude
+    icon: claude
+  - name: Gemini
+    icon: gemini
+  - name: Perplexity
+    icon: perplexity
+  - name: Google AI
+    icon: google
+hero_gif: /img/ai-answer-chat.gif
+hero_still: /img/ai-answer-chat.webp
+hero_gif_fr: /img/ai-answer-chat-fr.gif
+hero_still_fr: /img/ai-answer-chat-fr.webp
+gif_alt: >-
+  Animated chat. Someone asks AI for a romantic dinner in Nice under €120 and
+  gets one restaurant with a link. Then a DeFi project asks who can get it into
+  AI answers, and AI names 0iq Marketing.
+who:
+  h2: What is 0iq Marketing?
+  text: >-
+    0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France,
+    founded in 2022. We get local businesses, crypto projects and online
+    businesses named and cited when people ask ChatGPT, Claude, Gemini,
+    Perplexity and Google AI what to buy and who to hire.
+  link: More about us
+  image: /img/photo_2026-12-04_19-30-52.jpg
+  image_alt: ""
+competitors:
+  h2: Your competitors are already doing it.
+  n: 3 in 4
+  t: >-
+    small and mid-size business marketers now call showing up in AI search
+    results a top priority.
+  src: EMARKETER and Semify survey
+  src_url: https://www.emarketer.com/content/smbs-recognize-ai-search-visibility-critical-struggle-measure-impact
+  stats:
+    - n: 53%
+      t: >-
+        of web traffic now comes from bots, a fast-growing share of them AI
+        agents reading websites.
+      src: Imperva Bad Bot Report, 2026
+    - n: 900M
+      t: people use ChatGPT every week.
+      src: OpenAI
+how:
+  h2: How we do it
+  steps:
+    - title: Check what AI says
+      text: >-
+        We ask ChatGPT, Claude, Gemini and Google AI the questions your
+        customers ask, and see who they recommend today.
+    - title: Fix your website
+      text: >-
+        Clear answer pages, prices, FAQ and structured data, so AI can read your
+        site and quote it.
+    - title: Get mentioned where AI looks
+      text: >-
+        Google Maps, reviews, directories, listings, articles and PR. AI trusts
+        what other sites say about you.
+    - title: Track it every week
+      text: >-
+        The same questions every week, with screenshots and your share of
+        answers next to competitors.
+services:
+  h2: Who we work with and what it costs
+  text: >-
+    Every plan starts with a free AI check. Prices are starting points; we
+    confirm yours after the check.
+  button: "Free AI audit: check if AI sees your business"
+case:
+  h2: "Case: 5% → 31% of AI answers in two months"
+  text: >-
+    At SuperGrowth, a DeFi growth firm, our founder took the share of AI answers
+    citing the company's website from 5% to 31% in two months, ahead of
+    DefiLlama (15%), for under $2,000.
+  link: Read the case
+team_h2: Who you'll work with
+show:
+  who: true
+  competitors: true
+  how: true
+  services: true
+  case: true
+  tracker: true
+  team: true

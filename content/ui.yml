@@ -1,0 +1,92 @@
+# Short texts used on every page: menu, buttons, form, footer.
+lang: en
+nav:
+  services: Services
+  pricing: Pricing
+  case: Case study
+  blog: Blog
+  about: About
+  faq: FAQ
+  free_tool: Free tool
+  menu: Open menu
+  cta: Free AI check
+common:
+  from: from
+  per_month: / month
+  free: Free
+  see_more: See what we do
+  get_free: Get it free
+  ask: Ask about this
+  all_prices: See all prices and what's included
+  read_case: Read the full case
+segment:
+  get_check: Get a free check
+  see_prices: See prices
+  problem: Why you're not getting picked
+  examples: What it looks like for your business
+  do: What we can do for you
+  expect: What to expect
+  pricing: Pricing
+  faq: Questions people ask
+tracker:
+  h2: We're fixing our own name, in public.
+  text: We asked four AI assistants "What is 0iq marketing?". None of them knew us, and two called it slang for bad marketing. Changing these answers is our job, so we start with ours and post the result every week.
+  cols: [Assistant, What it says, Status]
+  goal: "Goal: every assistant describes 0iq Marketing as an AEO agency in Nice. Last checked"
+  blog_link: How we grow our own brand
+  statuses:
+    Wrong: Wrong
+    Close: Close
+    Right: Right
+form:
+  h2: Get a free AI check
+  text: We'll ask ChatGPT, Claude, Gemini and Google AI the questions your customers ask, and send you who they recommend. Free, within 48 hours.
+  book: Book a call with a specialist
+  write: Send a request
+  contact: Your email or Telegram
+  contact_ph: you@example.com or @handle
+  website: Your website
+  website_ph: example.com
+  goal: What are you trying to achieve?
+  goals:
+    - Get recommended by AI
+    - More local customers (calls, visits, bookings)
+    - Grow a crypto or Web3 project
+    - Something else
+  send: Send
+  privacy: We only use these details to reply to you.
+  privacy_link: Privacy policy
+  sending: Sending…
+  thanks: Thanks! We'll reply within 24 hours.
+  error: Something went wrong. Please email us at
+blog:
+  title: Blog | 0iq Marketing
+  meta: How to get your business named by ChatGPT, Perplexity, Gemini and Google AI, from 0iq Marketing.
+  h1: Blog
+  lede: How to get your business named by ChatGPT, Perplexity, Gemini and Google AI. Plus our weekly log of fixing our own name.
+  short_answer: "Short answer:"
+  published: Published
+  updated: Updated
+  faq: FAQ
+  cta_bold: Want AI to name your business?
+  cta_link: Get a free AI check
+  cta_text: We'll show you who ChatGPT, Perplexity and Google AI recommend in your market today.
+not_found:
+  title: Page not found | 0iq Marketing
+  h1: This page doesn't exist.
+  lede: "Maybe an AI made it up. Try one of these instead:"
+  home: Home
+team:
+  telegram: Telegram
+  whatsapp: WhatsApp
+  book: Book a call
+  message: "Hi {name}! I found you on 0iq.marketing and I'd like a free AI check."
+video:
+  play: Play video
+footer:
+  company: Company
+  contact: Contact
+  tagline: 0iq Marketing · AEO agency · Nice, France · since 2022
+  updated: Updated
+  legal: Legal
+  free_skill: Free AEO checker

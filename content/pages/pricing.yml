@@ -1,0 +1,85 @@
+# Prices themselves live in content/site.yml (prices). Here: what each one includes.
+title: Prices | AEO, local and crypto marketing | 0iq Marketing
+meta: "0iq Marketing prices: free AI check, AI visibility audit from {audit}, landing page from {landing}, monthly plans from {local}. Pay by bank transfer, USDC or USDT."
+h1: Prices
+lede: Start with a free AI check. Then pick a one-off job or a monthly plan. Prices are starting points; we confirm yours after the check.
+groups:
+  - h2: Start here
+    items:
+      - name: Free AI check
+        price: Free
+        text: See if AI recommends you today.
+        includes:
+          - Questions your customers ask, checked in ChatGPT, Claude, Gemini and Google AI
+          - Who they recommend instead of you
+          - A 20-minute walkthrough of the results
+  - h2: One-off jobs
+    items:
+      - name: AI visibility audit
+        key: audit
+        text: Know exactly where you stand and what to fix.
+        includes:
+          - 15 questions your customers ask
+          - Checked in ChatGPT, Claude, Gemini, Perplexity and Google AI
+          - Comparison with your competitors
+          - A prioritised action plan
+      - name: Landing page
+        key: landing
+        text: One page that turns visitors into calls and bookings.
+        includes:
+          - Prices, opening hours, location and a call or booking button
+          - In French and English
+          - Fast, mobile-first, readable by Google and AI
+      - name: Website fixes or new website
+        key: fixes
+        text: Make your site the source AI quotes.
+        includes:
+          - Answer pages and FAQ
+          - Structured data (schema.org) and llms.txt
+          - AI crawler access checked
+          - Or a new fast website in French and English
+  - h2: Monthly plans
+    items:
+      - name: Local business
+        key: local
+        unit: / month
+        text: More foot traffic, calls and reservations.
+        includes:
+          - Google Business Profile management
+          - Reviews system and replies to every review
+          - Directory listings (TripAdvisor, PagesJaunes and more)
+          - Instagram and Facebook ads management
+          - Weekly report
+        note: Ad budget not included.
+      - name: Google Maps ads
+        key: maps_ads
+        unit: / month
+        text: Ads that put you on the map when people nearby are ready to buy.
+        includes:
+          - Google Ads campaigns on Google Maps and local search
+          - Aimed at visits, calls, directions and bookings
+          - Call and booking tracking
+          - Weekly report
+        note: Ad budget paid directly to Google, not included.
+      - name: Online business
+        key: online
+        unit: / month
+        text: Outrank competitors in Google and in AI answers.
+        includes:
+          - AEO and SEO
+          - Content and comparison pages
+          - Google and Meta ads management
+          - Listings, reviews and analytics
+          - Weekly report
+        note: Ad budget not included.
+      - name: Crypto & Web3
+        key: crypto
+        unit: / month
+        text: Get recommended when people ask AI which project to use.
+        includes:
+          - AI visibility tracking across assistants
+          - CoinGecko, CoinMarketCap, DefiLlama and 100+ listings
+          - Posts on 20+ channels
+          - Crypto PR
+          - Weekly tracking report
+notes: Prices exclude VAT where applicable. Ad budgets are paid directly to the ad platforms. We accept bank transfer, USDC and USDT.

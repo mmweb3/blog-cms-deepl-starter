@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="band">
+  <div class="wrap">
+    <article class="post">
+      <h1>{{ p.h1 }}</h1>
+      {{ p.html|safe }}
+      <p class="soft small">{{ t.footer.updated }} {{ site.updated_h }}.</p>
+    </article>
+  </div>
+</section>
+{% endblock %}

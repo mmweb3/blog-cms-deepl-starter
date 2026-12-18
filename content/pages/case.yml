@@ -1,0 +1,72 @@
+slug: supergrowth
+title: "Case: how a DeFi growth firm beat DefiLlama in AI answers | 0iq Marketing"
+meta: >-
+  SuperGrowth went from 5% to 31% of AI answers citing its website in two
+  months, ahead of DefiLlama (15%), for under $2,000 and no paid ads.
+published: 2026-12-04
+crumb: SuperGrowth case
+h1: "SuperGrowth: how a DeFi growth firm beat DefiLlama in AI answers"
+lede: >-
+  The share of AI answers citing the company's website went from 5% to 31% in
+  two months, across 15 buyer questions. Under $2,000 spent, no paid ads.
+short_h2: "SuperGrowth: 5% to 31% of AI answers in two months"
+results:
+  h2: Results
+  stats:
+    - n: 5% → 31%
+      t: of AI answers citing the website, in 2 months
+    - n: 31% vs 15%
+      t: ahead of DefiLlama, the industry's biggest data site
+    - n: "#1"
+      t: most-cited page in AI answers, +1,250% citations
+    - n: 0% → 61%
+      t: of answers to "Who can help us grow TVL on our blockchain?"
+    - n: <$2,000
+      t: spent in total, no paid ads
+    - n: +72%
+      t: growth in brand mentions in AI answers in two weeks (22 Nov to 5 Dec)
+    - n: 2% → 30%
+      t: of answers to "Best firms to help a protocol get more token liquidity"
+  chart_h: Share of AI answers citing the website
+  bars:
+    - label: Before
+      value: 5
+      us: false
+    - label: DefiLlama
+      value: 15
+      us: false
+    - label: After 2 months
+      value: 31
+      us: true
+  chart_note: >-
+    DefiLlama is the largest DeFi data site. Data from OtterlyAI AI visibility
+    tracking, 15 buyer questions, December 2026.
+context:
+  h2: The client
+  text: >-
+    SuperGrowth (name changed) grows liquidity for blockchains and DeFi
+    protocols. Our founder Oleksii Sorokin led its AI visibility in-house in
+    2026, with one goal: win new clients on a lean budget.
+did:
+  h2: What we did
+  items:
+    - title: Brand monitoring
+      text: >-
+        Found the exact questions buyers ask AI, such as "Who can help us grow
+        TVL?".
+    - title: Answer-first content
+      text: Rewrote key pages and wrote guides that answer those questions directly.
+    - title: 20+ channels
+      text: >-
+        Published on Medium, Substack, Telegram and more, each pointing back to
+        the website.
+    - title: 100+ listings
+      text: Got the company listed on relevant websites AI reads.
+    - title: PR
+      text: An initial boost of coverage so AI trusts the source.
+takeaway:
+  h2: What it means for you
+  text: >-
+    AI names one, two, maybe three businesses and skips the rest. A small
+    budget, spent on the right pages, listings and mentions, was enough to beat
+    the market leader. The same work applies to your market.

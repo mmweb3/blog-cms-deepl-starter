@@ -1,0 +1,61 @@
+# Site-wide settings. Edit in Pages CMS ("Site settings") or here.
+name: 0iq Marketing
+short: 0iq
+url: https://0iq.marketing
+tagline: We make AI say your name.
+description: >-
+  0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France.
+  We get local businesses, crypto projects and online businesses named and cited
+  in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+founded: "2022-04"
+city: Nice
+country: France
+email: hello@example.com
+telegram: https://t.me/yourname   # empty = hidden
+x: https://x.com/0iqmarketing
+linkedin: https://www.linkedin.com/in/osorokin/
+calendly: https://calendly.com/yourname/30min
+og_image: /img/og.png   # picture shown when the site is shared in Telegram, X, LinkedIn
+updated: "2026-12-15"
+
+# Prices shown everywhere. Change here once.
+prices:
+  audit: 490
+  fixes: 990
+  landing: 690     # one-off landing page
+  maps_ads: 390    # Google Maps ads management, per month, ad budget not included
+  local: 590
+  online: 990
+  crypto: 1490
+
+team:
+  - name: Oleksii Sorokin
+    role: Founder & CEO
+    bio: Crypto growth marketer since 2022. Led AI visibility at SuperGrowth, taking it from 5% to 31% of AI answers in two months.
+    photo: /img/oleksii.webp
+    linkedin: https://www.linkedin.com/in/osorokin/
+    telegram: https://t.me/yourname
+    whatsapp: "+380635597220"
+    calendly: https://calendly.com/yourname/30min
+  - name: Eliott Néméjanski
+    role: Co-founder
+    bio: Strategy and the French market. Based in Nice.
+    photo: /img/eliott2.webp
+    linkedin: https://www.linkedin.com/in/eliott-néméjanski-025731310
+
+# "We're fixing our own name" tracker. Add a new check at the top each week.
+tracker:
+  checked: "2026-12-04"
+  rows:
+    - engine: Google AI Overview
+      said: Calls "0 IQ marketing" internet slang for out-of-touch, badly thought-out marketing.
+      status: Wrong
+    - engine: Gemini
+      said: Slang with two meanings, absurd meme marketing or an insult for bad brand decisions.
+      status: Wrong
+    - engine: ChatGPT
+      said: Not an established term. Guesses it might be an agency, but finds none.
+      status: Close
+    - engine: Claude
+      said: Finds only our X account and calls the name a self-deprecating crypto joke.
+      status: Close

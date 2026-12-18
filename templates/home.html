@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% block main %}
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>{{ p.h1 }}</h1>
+      <div class="row" style="margin-top:28px">
+        <a class="btn main" href="#check">{{ t.nav.cta }}</a>
+        <a class="btn" href="{{ L }}/case/{{ case.slug }}/">{{ t.nav.case }}</a>
+      </div>
+    </div>
+    <figure>
+      <picture>
+        <source srcset="{{ (lang == 'fr' and p.hero_still_fr) or p.hero_still }}" media="(prefers-reduced-motion: reduce)">
+        <img class="chat" src="{{ (lang == 'fr' and p.hero_gif_fr) or p.hero_gif }}" width="800" height="500" alt="{{ p.gif_alt }}" fetchpriority="high">
+      </picture>
+      <figcaption class="engines-cap">{{ p.lede }}
+        <ul class="engines">{% for e in p.engines %}<li>{{ ai_icons[e.icon]|safe }}{{ e.name }}</li>{% endfor %}</ul>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+{% if p.show.who %}<section class="band dark" aria-labelledby="who-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="who-h">{{ p.who.h2 }}</h2>
+      {% if p.who.image %}<img class="who-img" src="{{ p.who.image }}" alt="{{ p.who.image_alt }}" loading="lazy">{% endif %}
+    </div>
+    <div>
+      <p class="big" style="margin-top:0">{{ p.who.text }}</p>
+      <p style="margin-top:18px"><a href="{{ L }}/about/"><b>{{ p.who.link }} →</b></a></p>
+    </div>
+  </div>
+</section>{% endif %}
+
+{% if p.show.competitors %}<section class="band" aria-labelledby="comp-h">
+  <div class="wrap">
+    <h2 id="comp-h">{{ p.competitors.h2 }}</h2>
+    <div class="cards">
+      <div class="card hl"><div class="price" style="font-size:52px">{{ p.competitors.n }}</div><p>{{ p.competitors.t }}</p><p class="soft small"><a href="{{ p.competitors.src_url }}" rel="noopener">{{ p.competitors.src }}</a></p></div>
+      {% for s in p.competitors.stats %}<div class="card"><div class="price" style="font-size:52px">{{ s.n }}</div><p>{{ s.t }}</p><p class="soft small">{{ s.src }}</p></div>{% endfor %}
+    </div>
+  </div>
+</section>{% endif %}
+
+{% if p.show.how %}{{ m.do(p.how.steps, p.how.h2) }}{% endif %}
+
+{% if p.show.services %}{{ m.services() }}{% endif %}
+
+{% if p.show.case %}<section class="band dark" aria-labelledby="case-h">
+  <div class="wrap two">
+    <h2 id="case-h">{{ p.case.h2 }}</h2>
+    <div>
+      <p class="big" style="margin-top:0">{{ p.case.text }}</p>
+      <p style="margin-top:22px"><a class="btn acid" href="{{ L }}/case/{{ case.slug }}/">{{ p.case.link }}</a></p>
+    </div>
+  </div>
+</section>{% endif %}
+
+{% if p.show.tracker %}{{ m.tracker(site.tracker) }}{% endif %}
+
+{% if p.show.team %}<section class="band" aria-labelledby="team-h">
+  <div class="wrap">
+    <h2 id="team-h">{{ p.team_h2 }}</h2>
+    <div class="team">{% for tm in site.team %}{{ m.person(tm, false) }}{% endfor %}</div>
+  </div>
+</section>{% endif %}
+
+{{ m.form('home') }}
+{% endblock %}

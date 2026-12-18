@@ -1,0 +1,140 @@
+{% macro faq(items, title, id='faq') %}
+<section class="band" id="{{ id }}" aria-labelledby="{{ id }}-h">
+  <div class="wrap faq">
+    <h2 id="{{ id }}-h">{{ title }}</h2>
+    <div>{% for i in items %}<div class="qa"><h3>{{ i.q }}</h3><p>{{ i.a }}</p></div>{% endfor %}</div>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro bars(r) %}
+{% set top = r.bars|map(attribute='value')|max %}<div class="bars">{% for b in r.bars %}<div class="bar{% if b.us %} us{% endif %}"><span>{{ b.label }}</span><i style="width:{{ (b.value / top * 100)|round(1) }}%"></i><b>{{ b.value }}%</b></div>{% endfor %}</div>
+{% endmacro %}
+
+{% macro case(c) %}
+<section class="band dark" id="results" aria-labelledby="case-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="case-h">{{ c.short_h2 }}</h2>
+      <p class="soft" style="margin-top:16px">{{ c.context.text }}</p>
+      <div class="stats">{% for s in c.results.stats[2:4] + c.results.stats[5:6] %}<div class="stat"><b>{{ s.n }}</b><span class="soft">{{ s.t }}</span></div>{% endfor %}</div>
+    </div>
+    <div>
+      <h3>{{ c.results.chart_h }}</h3>
+      {{ bars(c.results) }}
+      <p class="soft small" style="margin-top:14px">{{ c.results.chart_note }}</p>
+      <p style="margin-top:22px"><a class="btn acid" href="{{ L }}/case/{{ c.slug }}/">{{ t.common.read_case }}</a></p>
+    </div>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro tracker(tr) %}
+<section class="band cyan" id="our-name" aria-labelledby="own-h">
+  <div class="wrap">
+    <div class="two" style="align-items:end;margin-bottom:28px">
+      <h2 id="own-h">{{ t.tracker.h2 }}</h2>
+      <p>{{ t.tracker.text }}</p>
+    </div>
+    <div class="tbl"><table>
+      <thead><tr>{% for c in t.tracker.cols %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>{% for r in tr.rows %}<tr><td>{{ r.engine }}</td><td>{{ r.said }}</td><td><span class="tag {{ r.status|lower }}">{{ (t.tracker.statuses or {}).get(r.status, r.status) }}</span></td></tr>{% endfor %}</tbody>
+    </table></div>
+    <p class="small" style="margin-top:14px">{{ t.tracker.goal }} {{ tr.checked_h }}. <a href="{{ L }}/blog/"><b>{{ t.tracker.blog_link }} →</b></a></p>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro pricing(rows, id='pricing', title='Pricing') %}
+<section class="band" id="{{ id }}" aria-labelledby="{{ id }}-h">
+  <div class="wrap">
+    <h2 id="{{ id }}-h">{{ title }}</h2>
+    <div class="cards">
+      {% for p in rows %}<div class="card">
+        <h3>{{ p.name }}</h3>
+        <div class="price">{% if p.from %}<small>{{ t.common.from }} </small>{% endif %}{{ p.price_h }}{% if p.unit %}<small> {{ p.unit }}</small>{% endif %}</div>
+        <p class="soft">{{ p.text }}</p>
+        <a class="btn" href="#check">{% if p.free %}{{ t.common.get_free }}{% else %}{{ t.common.ask }}{% endif %}</a>
+      </div>{% endfor %}
+    </div>
+    <p class="soft small" style="margin-top:16px"><a href="{{ L }}/pricing/">{{ t.common.all_prices }} →</a></p>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro form(source) %}
+<section class="band dark" id="check" aria-labelledby="check-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="check-h">{{ t.form.h2 }}</h2>
+      <p class="big soft">{{ t.form.text }}</p>
+    </div>
+    <div class="cta">
+      <a class="btn acid" href="{{ site.calendly }}" rel="noopener">{{ t.form.book }}</a>
+      <details class="req" id="check-req">
+        <summary class="btn light">{{ t.form.write }}</summary>
+        <form class="form" id="check-form" method="post" action="/api/check">
+          <input type="hidden" name="source" value="{{ source }}">
+          <input type="hidden" name="lang" value="{{ lang }}">
+          <label>{{ t.form.contact }}<input name="contact" type="text" required placeholder="{{ t.form.contact_ph }}" autocomplete="email"></label>
+          <label>{{ t.form.website }}<input name="website" type="text" inputmode="url" required placeholder="{{ t.form.website_ph }}" autocomplete="url"></label>
+          <label>{{ t.form.goal }}<select name="goal" required>{% for g in t.form.goals %}<option>{{ g }}</option>{% endfor %}</select></label>
+          <div id="ts"></div>
+          <button class="btn acid" type="submit">{{ t.form.send }}</button>
+          <p class="soft small">{{ t.form.privacy }} <a href="{{ L }}/legal/#privacy">{{ t.form.privacy_link }}</a>.</p>
+          <p class="msg" role="status"></p>
+        </form>
+      </details>
+      <p class="soft small">{{ site.email }}{% if site.telegram %} · <a href="{{ site.telegram }}">Telegram</a>{% endif %}</p>
+    </div>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro do(items, h) %}
+<section class="band" aria-labelledby="do-h">
+  <div class="wrap">
+    <h2 id="do-h">{{ h }}</h2>
+    <div class="do">{% for d in items %}<div><h3>{{ d.title }}</h3><p>{{ d.text }}</p></div>{% endfor %}</div>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro services(id='pricing') %}
+<section class="band" id="{{ id }}" aria-labelledby="{{ id }}-h">
+  <div class="wrap">
+    <h2 id="{{ id }}-h">{{ services_block.h2 }}</h2>
+    <p class="soft" style="margin-top:14px;max-width:40em">{{ services_block.text }}</p>
+    <div class="cards">
+      {% for s in segments %}<div class="card{% if path == L ~ '/' ~ s.slug ~ '/' %} hl{% endif %}">
+        <h3>{{ s.card }}</h3>
+        <div class="price"><small>{{ t.common.from }} </small>{{ s.price_h }}<small> {{ t.common.per_month }}</small></div>
+        <p class="soft">{{ s.card_text }}</p>
+        <ul>{% for pt in s.card_points %}<li>{{ pt }}</li>{% endfor %}</ul>
+        {% if s.card_link and s.card_link.text %}<p><a href="{{ L }}{{ s.card_link.href }}"><b>{{ s.card_link.text }} →</b></a></p>{% endif %}
+        {% if path != L ~ '/' ~ s.slug ~ '/' %}<a class="btn" href="{{ L }}/{{ s.slug }}/">{{ t.common.see_more }}</a>{% endif %}
+      </div>{% endfor %}
+    </div>
+    <div class="row" style="margin-top:24px;align-items:center">
+      <a class="btn acid" href="#check">{{ services_block.button }}</a>
+      <a href="{{ L }}/pricing/">{{ t.common.all_prices }} →</a>
+    </div>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro person(tm, anchor=false) %}
+<div class="person"{% if anchor %} id="{{ tm.name.split()[0]|lower }}"{% endif %}>
+  {% if tm.photo %}<img class="ph" src="{{ tm.photo }}" alt="{{ tm.name }}" width="88" height="88" loading="lazy" decoding="async">{% else %}<div class="ph" aria-hidden="true">{{ tm.name[0] }}</div>{% endif %}
+  <div>
+    <h3>{{ tm.name }}</h3><p class="soft small" style="margin:2px 0 8px">{{ tm.role }}</p><p>{{ tm.bio }}</p>
+    {% set msg = t.team.message|replace("{name}", tm.name.split()[0])|urlencode %}
+    <p class="contacts">
+      {% if tm.telegram %}<a class="chip-btn" href="{{ tm.telegram }}?text={{ msg }}" rel="noopener">{{ t.team.telegram }}</a>{% endif %}
+      {% if tm.whatsapp %}<a class="chip-btn" href="https://wa.me/{{ tm.whatsapp|replace("+", "")|replace(" ", "") }}?text={{ msg }}" rel="noopener">{{ t.team.whatsapp }}</a>{% endif %}
+      {% if tm.calendly %}<a class="chip-btn" href="{{ tm.calendly }}" rel="noopener">{{ t.team.book }}</a>{% endif %}
+      {% if tm.linkedin %}<a class="chip-btn" href="{{ tm.linkedin }}" rel="noopener">LinkedIn</a>{% endif %}
+    </p>
+  </div>
+</div>
+{% endmacro %}

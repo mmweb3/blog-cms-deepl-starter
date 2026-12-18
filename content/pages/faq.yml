@@ -1,0 +1,76 @@
+title: FAQ about AEO and 0iq Marketing | 0iq
+meta: Answers about AEO, AI search, prices, timing and payment at 0iq Marketing, an AEO agency in Nice, France.
+h1: Questions people ask
+lede: About AEO, AI answers, prices and how we work. Can't find yours? Ask us.
+groups:
+  - h2: About 0iq and AEO
+    id: about
+    items:
+      - q: What is 0iq Marketing?
+        a: 0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France, founded in April 2022. It gets businesses named and cited in answers from ChatGPT, Claude, Gemini, Perplexity and Google AI.
+      - q: What is AEO?
+        a: Answer engine optimisation is the work of getting a business named and cited in answers from AI assistants such as ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. SEO aims for a place in a list of links. AEO aims for a mention inside the answer itself.
+      - q: Is SEO dead?
+        a: No. AI assistants still search the web and read pages before they answer, so a fast, clear, well-linked website still matters. What changed is the goal. Being ranked is not enough; you want to be the source the answer quotes.
+      - q: How long does it take?
+        a: First changes in AI answers usually show within 4 to 8 weeks. Google Maps and reviews can move faster. In our SuperGrowth case, the share of AI answers citing the company went from 5% to 31% in two months.
+      - q: How do you measure results?
+        a: We pick the questions your customers ask, then check every week what ChatGPT, Perplexity, Gemini and Google AI answer. You get screenshots and the share of answers that name or cite you, next to your competitors.
+      - q: Why is it called 0iq?
+        a: The agency started in 2022 as a growth agency for crypto projects, where "0 IQ" is a running joke. Today the joke fits the job. Your customers stopped searching and started asking AI, and we make sure it answers with your name. It is spelled 0iq, with a zero, and is not related to the "IQ Marketing" agencies.
+      - q: Who do you work with?
+        a: Local businesses in Nice and on the Côte d'Azur (restaurants, hotels, clinics, real estate), crypto and Web3 projects, and online businesses such as online stores, SaaS and online schools. We work remotely with clients anywhere.
+  - h2: Prices and payment
+    id: pricing
+    items:
+      - q: How much does it cost?
+        a: The first AI check is free. An AI visibility audit starts at {audit}, a landing page at {landing}, website fixes at {fixes}, and monthly plans at {local} for local businesses, {online} for online businesses and {crypto} for crypto projects.
+      - q: Do you accept crypto?
+        a: Yes. We accept stablecoins (USDC, USDT) as well as bank transfer.
+      - q: Is the ad budget included?
+        a: No. Ad budgets are paid directly to Google or Meta. Our fee covers managing the campaigns.
+      - q: How can I pay?
+        a: By bank transfer or in stablecoins (USDC, USDT).
+      - q: Do prices include VAT?
+        a: Prices exclude VAT where applicable.
+      - q: Why do prices say "from"?
+        a: The final price depends on your business and what needs doing. After the free AI check we send you a quote before any work starts.
+      - q: Can I order a one-off job without a monthly plan?
+        a: Yes. The audit, a landing page or website fixes can be ordered on their own.
+  - h2: Local business
+    id: local
+    items:
+      - q: How do I get my business to show up on Google Maps?
+        a: Google ranks local results by relevance, distance and prominence. In practice that means a complete Google Business Profile with the right categories, recent photos and posts, many recent reviews, and consistent name, address and phone on your website and in directories. We handle all of it.
+      - q: Can ChatGPT recommend my restaurant or clinic?
+        a: Yes. When people ask ChatGPT, Gemini or Google AI for "the best" in Nice, the answer is built from Google profiles, reviews, directories and websites. The more complete and consistent your information is across them, the more likely you are to be named.
+      - q: Is the ad budget included in the price?
+        a: No. You pay Meta directly for ads, so you keep full control of the spend. We manage the campaigns, the targeting and the creative.
+      - q: Do I need a new website?
+        a: Not always. If your current site is fast, mobile-friendly and shows your prices and booking clearly, we improve it. If not, a new small site is usually cheaper than fixing an old one.
+      - q: Do you speak French?
+        a: Yes. We work in French and English, and also Ukrainian and Russian.
+  - h2: Crypto & Web3
+    id: crypto
+    items:
+      - q: Which AI assistants do you track?
+        a: ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. We use tracking tools such as OtterlyAI and manual checks with screenshots.
+      - q: "Can you guarantee we'll be #1 in ChatGPT?"
+        a: No one can guarantee what an AI model says. We can guarantee the work, the tracking and an honest weekly report. Our SuperGrowth case went from 5% to 31% of answers in two months.
+      - q: Do you buy fake engagement or paid shills?
+        a: No. AI assistants trust sources with real history. We build real listings, real articles and real mentions.
+      - q: How fast will we see results?
+        a: Usually 4 to 8 weeks for the first measurable change in AI answers. Listings and docs fixes are often picked up sooner.
+  - h2: Online business
+    id: online
+    items:
+      - q: What's the difference between SEO and AEO?
+        a: SEO gets your pages ranked in Google's list of links. AEO gets your business named inside AI answers from ChatGPT, Perplexity, Gemini and Google AI Overviews. We do both, because AI assistants read the same pages Google ranks.
+      - q: Is ad management included?
+        a: Yes, managing Google and Meta campaigns is included in the monthly plan. The ad budget itself is paid directly to the platforms.
+      - q: Do you write the content?
+        a: Yes. We write articles, comparison pages and short video scripts, and you approve them before they go live.
+      - q: Which platforms do you work with?
+        a: Shopify, WooCommerce, Webflow, WordPress and custom sites. If you can edit it, we can work with it.
+      - q: How do you report results?
+        a: One short weekly report with traffic, leads or sales, Google rankings, ad results and AI answers for your key questions.

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var ck; try { ck = localStorage.getItem('ck'); } catch (e) {}
+  gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage: ck === 'yes' ? 'granted' : 'denied', wait_for_update: 500});
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+  addEventListener('load', function () { setTimeout(function () {
+    ['https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX',
+     'https://www.googletagmanager.com/gtm.js?id=GTM-XXXXXXX'].forEach(function (u) {
+      var g = document.createElement('script'); g.async = true; g.src = u; document.head.appendChild(g);
+    });
+  }, 1500); });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ meta }}">
+<link rel="canonical" href="{{ site.url }}{{ path }}">
+{% for a in alternates %}<link rel="alternate" hreflang="{{ a.lang }}" href="{{ site.url }}{{ a.path }}">
+{% endfor %}<meta property="og:type" content="{{ og_type|default('website') }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ meta }}">
+<meta property="og:url" content="{{ site.url }}{{ path }}">
+<meta property="og:image" content="{{ site.url }}{{ og_image or site.og_image }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-512.png">
+<link rel="preload" href="/fonts/inter-display-900.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/site.css?v={{ css_v }}">
+<link rel="alternate" type="application/rss+xml" title="0iq blog" href="/blog/rss.xml">
+{% for ld in jsonld %}<script type="application/ld+json">{{ ld|tojson }}</script>
+{% endfor %}
+<script>
+  function loadClarity(){(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "YOUR_CLARITY_ID");}
+  if (ck === 'yes') loadClarity();
+</script>
+</head>
+<body>
+{% set nav_links = [(L ~ '/pricing/', t.nav.pricing), (L ~ '/case/supergrowth/', t.nav.case), (L ~ '/about/', t.nav.about), (L ~ '/faq/', t.nav.faq), (L ~ '/blog/', t.nav.blog), (L ~ '/free-aeo-skill/', t.nav.free_tool)] %}
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="{{ L }}/" aria-label="0iq Marketing home">{{ logo|safe }}</a>
+    <nav class="nav" aria-label="Main">
+      <details class="dd">
+        <summary>{{ t.nav.services }}</summary>
+        <div class="dd-list">{% for s in segments %}<a href="{{ L }}/{{ s.slug }}/"{% if path == L ~ '/' ~ s.slug ~ '/' %} aria-current="page"{% endif %}><b>{{ s.card }}</b><span class="soft small">{{ t.common.from }} {{ s.price_h }} {{ t.common.per_month }}</span></a>{% endfor %}</div>
+      </details>
+      {% for href, label in nav_links %}<a href="{{ href }}"{% if path.startswith(href) %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+    </nav>
+    {% if lang_switch %}<div class="langsw" role="group" aria-label="Language / Langue">
+      {% for code in ['en', 'fr'] %}{% if code == lang %}<span aria-current="true">{{ code|upper }}</span>{% else %}<a href="{{ lang_switch.path }}" hreflang="{{ code }}" lang="{{ code }}">{{ code|upper }}</a>{% endif %}{% endfor %}
+    </div>{% endif %}
+    <a class="btn main" href="{{ check_link }}">{{ t.nav.cta }}</a>
+    <details class="mnav">
+      <summary aria-label="{{ t.nav.menu }}"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path class="i-open" d="M3 6h18M3 12h18M3 18h18"/><path class="i-close" d="M5 5l14 14M19 5L5 19"/></svg></summary>
+      <nav class="mnav-list" aria-label="Mobile">
+        <p class="mnav-h">{{ t.nav.services }}</p>
+        {% for s in segments %}<a class="mnav-svc" href="{{ L }}/{{ s.slug }}/"><b>{{ s.card }}</b><span>{{ t.common.from }} {{ s.price_h }} {{ t.common.per_month }}</span></a>{% endfor %}
+        <div class="mnav-grid">{% for href, label in nav_links %}<a href="{{ href }}">{{ label }}</a>{% endfor %}
+</div>
+        <a class="btn acid" href="{{ check_link }}">{{ t.nav.cta }}</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main>
+{% block main %}{% endblock %}
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fcol fbrand">
+      {{ logo|safe }}
+      <p>{{ t.footer.tagline }}</p>
+      <a class="btn acid" href="{{ check_link }}">{{ t.nav.cta }}</a>
+    </div>
+    <nav class="fcol" aria-label="{{ t.nav.services }}">
+      <p class="fh">{{ t.nav.services }}</p>
+      {% for s in segments %}<a href="{{ L }}/{{ s.slug }}/">{{ s.card }}</a>{% endfor %}
+      <a href="{{ L }}/pricing/">{{ t.nav.pricing }}</a>
+      <a href="{{ L }}/free-aeo-skill/">{{ t.footer.free_skill }}</a>
+    </nav>
+    <nav class="fcol" aria-label="{{ t.footer.company }}">
+      <p class="fh">{{ t.footer.company }}</p>
+      <a href="{{ L }}/about/">{{ t.nav.about }}</a>
+      <a href="{{ L }}/case/supergrowth/">{{ t.nav.case }}</a>
+      <a href="{{ L }}/faq/">{{ t.nav.faq }}</a>
+      <a href="{{ L }}/blog/">{{ t.nav.blog }}</a>
+    </nav>
+    <nav class="fcol" aria-label="{{ t.footer.contact }}">
+      <p class="fh">{{ t.footer.contact }}</p>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      {% if site.telegram %}<a href="{{ site.telegram }}">Telegram</a>{% endif %}
+      <a href="{{ site.x }}">X (Twitter)</a>
+      <a href="{{ site.linkedin }}">LinkedIn</a>
+    </nav>
+    <p class="fbottom"><a href="{{ L }}/legal/">{{ t.footer.legal }}</a> · {{ t.footer.updated }} {{ site.updated_h }}</p>
+  </div>
+</footer>
+<script>
+document.addEventListener('click',e=>{for(const d of document.querySelectorAll('details.dd[open],details.mnav[open]'))if(!d.contains(e.target))d.open=false});
+</script>
+{% if has_form %}
+<script>
+{const f=document.getElementById('check-form'),box=document.getElementById('check-req');let tsDone=false;
+window.tsLoad=()=>{if(box&&box.open&&!tsDone){turnstile.render('#ts',{sitekey:'{{ turnstile_key }}',theme:'dark',size:'flexible'});tsDone=true}};
+let tsAdded=false;const addTs=()=>{if(tsAdded){window.turnstile&&tsLoad();return}tsAdded=true;const s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=tsLoad';s.async=true;document.head.appendChild(s)};
+if(box){box.addEventListener('toggle',()=>{if(box.open)addTs()});if(location.hash==='#check-req'){box.open=true}}
+if(f){f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button');b.disabled=true;m.textContent={{ t.form.sending|tojson }};const err={{ (t.form.error ~ ' ' ~ site.email ~ '.')|tojson }};try{const r=await fetch('/api/check',{method:'POST',body:new FormData(f)});const j=await r.json().catch(()=>({}));if(r.ok&&j.ok){f.reset();m.textContent={{ t.form.thanks|tojson }};}else{m.textContent=j.error||err;window.turnstile&&turnstile.reset('#ts')}}catch(_){m.textContent=err}b.disabled=false;});}}
+</script>
+{% endif %}
+<div id="ck" class="ck" role="dialog" aria-label="Cookies" hidden>
+  <p>{{ "Nous utilisons des cookies de mesure d'audience pour améliorer le site." if lang == 'fr' else "We use analytics cookies to improve this site." }}</p>
+  <div><button type="button" class="btn" data-ck="no">{{ "Refuser" if lang == 'fr' else "Decline" }}</button><button type="button" class="btn" data-ck="yes">{{ "Accepter" if lang == 'fr' else "Accept" }}</button></div>
+</div>
+<script>
+{const b=document.getElementById('ck');if(!ck)b.hidden=false;
+b.addEventListener('click',e=>{const v=e.target.dataset&&e.target.dataset.ck;if(!v)return;
+try{localStorage.setItem('ck',v)}catch(_){}b.hidden=true;
+if(v==='yes'){gtag('consent','update',{analytics_storage:'granted'});loadClarity()}})}
+</script>
+</body>
+</html>

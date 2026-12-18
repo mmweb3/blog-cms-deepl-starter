@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% block main %}
+<section class="band">
+  <div class="wrap">
+    <h1>{{ p.h1 }}</h1>
+    <p class="lede">{{ p.lede }}</p>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" aria-labelledby="story-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="story-h">{{ p.story.h2 }}</h2>
+      <div class="prose">{% for para in p.story.paragraphs %}<p>{{ para }}</p>{% endfor %}</div>
+      <p style="margin-top:14px"><a href="{{ L }}/blog/why-we-named-it-0iq/"><b>{{ p.story.name_link }} →</b></a> · <a href="{{ L }}/case/supergrowth/"><b>{{ t.nav.case }} →</b></a></p>
+    </div>
+    <div>
+      <h2 id="facts-h" style="font-size:28px">{{ p.facts.h2 }}</h2>
+      <dl class="facts" style="margin-top:18px">{% for f in p.facts['items'] %}<dt>{{ f.label }}</dt><dd>{{ f.value }}</dd>{% endfor %}</dl>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" aria-labelledby="team-h">
+  <div class="wrap">
+    <h2 id="team-h">{{ p.team_h2 }}</h2>
+    <div class="team">{% for tm in site.team %}{{ m.person(tm, true) }}{% endfor %}</div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" aria-labelledby="ct-h">
+  <div class="wrap">
+    <h2 id="ct-h">{{ p.contacts_h2 }}</h2>
+    <dl class="facts" style="margin-top:18px">
+      <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+      {% if site.telegram %}<dt>Telegram</dt><dd><a href="{{ site.telegram }}">{{ site.telegram|replace('https://','') }}</a></dd>{% endif %}
+      <dt>X</dt><dd><a href="{{ site.x }}">{{ site.x|replace('https://','') }}</a></dd>
+      <dt>LinkedIn</dt><dd><a href="{{ site.linkedin }}">Oleksii Sorokin</a></dd>
+    </dl>
+  </div>
+</section>
+{{ m.form('about') }}
+{% endblock %}

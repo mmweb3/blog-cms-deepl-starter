@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="band">
+  <div class="wrap" style="max-width:820px">
+    <h1>{{ t.blog.h1 }}</h1>
+    <p class="lede">{{ t.blog.lede }}</p>
+    <div class="posts">{% for post in posts %}<div class="post-item">
+      {% if post.cover %}<a href="{{ L }}/blog/{{ post.slug }}/"><img class="cover" src="{{ post.cover }}" alt="{{ post.cover_alt or '' }}" loading="lazy"></a>{% endif %}
+      <p class="soft small">{{ post.date_h }} · {{ post.author }}</p>
+      <a href="{{ L }}/blog/{{ post.slug }}/"><h2>{{ post.title }}</h2></a>
+      <p class="soft">{{ post.description }}</p>
+    </div>{% endfor %}</div>
+  </div>
+</section>
+{% endblock %}

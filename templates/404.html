@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="band">
+  <div class="wrap" style="max-width:720px">
+    <h1>{{ t.not_found.h1 }}</h1>
+    <p class="lede">{{ t.not_found.lede }}</p>
+    <div class="row"><a class="btn main" href="{{ L }}/">{{ t.not_found.home }}</a><a class="btn" href="{{ L }}/blog/">{{ t.nav.blog }}</a><a class="btn" href="{{ L }}/#check">{{ t.nav.cta }}</a></div>
+  </div>
+</section>
+{% endblock %}

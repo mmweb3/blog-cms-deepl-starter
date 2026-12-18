@@ -1,0 +1,1238 @@
+# French texts of the site (/fr/). One entry per English text.
+# Edit "fr" to correct a translation, tick "checked" when Eliott has proofread it.
+# English texts that are not here are translated by DeepL when the site is built
+# (if DEEPL_API_KEY is set in Cloudflare), otherwise they stay in English.
+entries:
+- en: 0iq Marketing
+  fr: 0iq Marketing
+  checked: false
+- en: 0iq
+  fr: 0iq
+  checked: false
+- en: We make AI say your name.
+  fr: Nous faisons dire votre nom à l'IA.
+  checked: false
+- en: 0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France. We get local businesses, crypto projects and online businesses named and cited in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+  fr: 0iq Marketing est une agence d'optimisation pour les moteurs de réponse (AEO) basée à Nice, en France. Nous faisons citer et recommander les commerces locaux, les projets crypto et les entreprises en ligne dans ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google.
+  checked: false
+- en: Nice
+  fr: Nice
+  checked: false
+- en: France
+  fr: France
+  checked: false
+- en: Oleksii Sorokin
+  fr: Oleksii Sorokin
+  checked: false
+- en: Founder & CEO
+  fr: Fondateur et CEO
+  checked: false
+- en: Crypto growth marketer since 2022. Led AI visibility at SuperGrowth, taking it from 5% to 31% of AI answers in two months.
+  fr: Marketeur growth dans la crypto depuis 2022. A piloté la visibilité IA d'SuperGrowth, passée de 5 % à 31 % des réponses IA en deux mois.
+  checked: false
+- en: Eliott Néméjanski
+  fr: Eliott Néméjanski
+  checked: false
+- en: Co-founder
+  fr: Cofondateur
+  checked: false
+- en: Strategy and the French market. Based in Nice.
+  fr: Stratégie et marché français. Basé à Nice.
+  checked: false
+- en: Google AI Overview
+  fr: Google AI Overview
+  checked: false
+- en: Calls "0 IQ marketing" internet slang for out-of-touch, badly thought-out marketing.
+  fr: Présente « 0 IQ marketing » comme de l'argot internet pour un marketing déconnecté et mal pensé.
+  checked: false
+- en: Gemini
+  fr: Gemini
+  checked: false
+- en: Slang with two meanings, absurd meme marketing or an insult for bad brand decisions.
+  fr: 'De l''argot à deux sens : un marketing absurde façon mème, ou une insulte pour de mauvaises décisions de marque.'
+  checked: false
+- en: ChatGPT
+  fr: ChatGPT
+  checked: false
+- en: Not an established term. Guesses it might be an agency, but finds none.
+  fr: Pas un terme établi. Suppose qu'il pourrait s'agir d'une agence, mais n'en trouve aucune.
+  checked: false
+- en: Claude
+  fr: Claude
+  checked: false
+- en: Finds only our X account and calls the name a self-deprecating crypto joke.
+  fr: Ne trouve que notre compte X et voit dans le nom une blague crypto autodérisoire.
+  checked: false
+- en: Services
+  fr: Services
+  checked: false
+- en: Pricing
+  fr: Tarifs
+  checked: false
+- en: Case study
+  fr: Étude de cas
+  checked: false
+- en: Blog
+  fr: Blog
+  checked: false
+- en: About
+  fr: À propos
+  checked: false
+- en: FAQ
+  fr: FAQ
+  checked: false
+- en: Open menu
+  fr: Ouvrir le menu
+  checked: false
+- en: Free AI check
+  fr: Audit IA gratuit
+  checked: false
+- en: from
+  fr: dès
+  checked: false
+- en: / month
+  fr: / mois
+  checked: false
+- en: Free
+  fr: Gratuit
+  checked: false
+- en: See what we do
+  fr: Voir ce que nous faisons
+  checked: false
+- en: Get it free
+  fr: L'obtenir gratuitement
+  checked: false
+- en: Ask about this
+  fr: En savoir plus
+  checked: false
+- en: See all prices and what's included
+  fr: Voir tous les tarifs et ce qui est inclus
+  checked: false
+- en: Read the full case
+  fr: Lire le cas complet
+  checked: false
+- en: Get a free check
+  fr: Obtenir un audit gratuit
+  checked: false
+- en: See prices
+  fr: Voir les tarifs
+  checked: false
+- en: Why you're not getting picked
+  fr: Pourquoi on ne vous choisit pas
+  checked: false
+- en: What it looks like for your business
+  fr: Ce que cela donne pour votre activité
+  checked: false
+- en: What we can do for you
+  fr: Ce que nous pouvons faire pour vous
+  checked: false
+- en: What to expect
+  fr: À quoi vous attendre
+  checked: false
+- en: Questions people ask
+  fr: Questions fréquentes
+  checked: false
+- en: We're fixing our own name, in public.
+  fr: Nous réparons notre propre nom, en public.
+  checked: false
+- en: We asked four AI assistants "What is 0iq marketing?". None of them knew us, and two called it slang for bad marketing. Changing these answers is our job, so we start with ours and post the result every week.
+  fr: 'Nous avons demandé à quatre assistants IA « Qu''est-ce que 0iq marketing ? ». Aucun ne nous connaissait, et deux y ont vu de l''argot pour du mauvais marketing. Changer ces réponses, c''est notre métier : nous commençons par les nôtres et publions le résultat chaque semaine.'
+  checked: false
+- en: Assistant
+  fr: Assistant
+  checked: false
+- en: What it says
+  fr: Ce qu'il dit
+  checked: false
+- en: Status
+  fr: Statut
+  checked: false
+- en: 'Goal: every assistant describes 0iq Marketing as an AEO agency in Nice. Last checked'
+  fr: 'Objectif : que chaque assistant décrive 0iq Marketing comme une agence AEO à Nice. Dernière vérification :'
+  checked: false
+- en: How we grow our own brand
+  fr: Comment nous développons notre propre marque
+  checked: false
+- en: Get a free AI check
+  fr: Obtenez un audit IA gratuit
+  checked: false
+- en: We'll ask ChatGPT, Claude, Gemini and Google AI the questions your customers ask, and send you who they recommend. Free, within 48 hours.
+  fr: Nous posons à ChatGPT, Claude, Gemini et Google AI les questions de vos clients, et nous vous envoyons qui ils recommandent. Gratuit, sous 48 heures.
+  checked: false
+- en: Book a 30-min call
+  fr: Réserver un appel de 30 min
+  checked: false
+- en: Send a request
+  fr: Envoyer une demande
+  checked: false
+- en: Your email or Telegram
+  fr: Votre e-mail ou Telegram
+  checked: false
+- en: you@example.com or @handle
+  fr: vous@exemple.fr ou @pseudo
+  checked: false
+- en: Your website
+  fr: Votre site web
+  checked: false
+- en: example.com
+  fr: exemple.fr
+  checked: false
+- en: What are you trying to achieve?
+  fr: Quel est votre objectif ?
+  checked: false
+- en: Get recommended by AI
+  fr: Être recommandé par l'IA
+  checked: false
+- en: More local customers (calls, visits, bookings)
+  fr: Plus de clients locaux (appels, visites, réservations)
+  checked: false
+- en: Grow a crypto or Web3 project
+  fr: Développer un projet crypto ou Web3
+  checked: false
+- en: Something else
+  fr: Autre chose
+  checked: false
+- en: Send
+  fr: Envoyer
+  checked: false
+- en: We only use these details to reply to you.
+  fr: Nous utilisons ces informations uniquement pour vous répondre.
+  checked: false
+- en: Privacy policy
+  fr: Politique de confidentialité
+  checked: false
+- en: Sending…
+  fr: Envoi…
+  checked: false
+- en: Thanks! We'll reply within 24 hours.
+  fr: Merci ! Nous vous répondons sous 24 heures.
+  checked: false
+- en: Something went wrong. Please email us at
+  fr: Une erreur s'est produite. Écrivez-nous à
+  checked: false
+- en: Blog | 0iq Marketing
+  fr: Blog | 0iq Marketing
+  checked: false
+- en: How to get your business named by ChatGPT, Perplexity, Gemini and Google AI, from 0iq Marketing.
+  fr: Comment faire citer votre entreprise par ChatGPT, Perplexity, Gemini et Google AI, par 0iq Marketing.
+  checked: false
+- en: How to get your business named by ChatGPT, Perplexity, Gemini and Google AI. Plus our weekly log of fixing our own name.
+  fr: Comment faire citer votre entreprise par ChatGPT, Perplexity, Gemini et Google AI. Et notre journal hebdomadaire pour réparer notre propre nom.
+  checked: false
+- en: 'Short answer:'
+  fr: 'En bref :'
+  checked: false
+- en: Want AI to name your business?
+  fr: Vous voulez que l'IA cite votre entreprise ?
+  checked: false
+- en: We'll show you who ChatGPT, Perplexity and Google AI recommend in your market today.
+  fr: Nous vous montrons qui ChatGPT, Perplexity et Google AI recommandent aujourd'hui sur votre marché.
+  checked: false
+- en: Page not found | 0iq Marketing
+  fr: Page introuvable | 0iq Marketing
+  checked: false
+- en: This page doesn't exist.
+  fr: Cette page n'existe pas.
+  checked: false
+- en: 'Maybe an AI made it up. Try one of these instead:'
+  fr: 'Peut-être qu''une IA l''a inventée. Essayez plutôt :'
+  checked: false
+- en: Home
+  fr: Accueil
+  checked: false
+- en: Company
+  fr: Entreprise
+  checked: false
+- en: Contact
+  fr: Contact
+  checked: false
+- en: 0iq Marketing · AEO agency · Nice, France · since 2022
+  fr: 0iq Marketing · agence AEO · Nice, France · depuis 2022
+  checked: false
+- en: Legal
+  fr: Mentions légales
+  checked: false
+- en: 0iq Marketing | AEO agency in Nice, France
+  fr: 0iq Marketing | Agence AEO à Nice, France
+  checked: false
+- en: 0iq Marketing is an AEO agency in Nice, France. We get local businesses, crypto projects and online businesses recommended by ChatGPT, Claude, Gemini and Google AI.
+  fr: 0iq Marketing est une agence AEO à Nice. Nous faisons recommander les commerces locaux, les projets crypto et les entreprises en ligne par ChatGPT, Claude, Gemini et Google AI.
+  checked: false
+- en: Your next customer won't Google you. They'll ask AI.
+  fr: Votre prochain client ne vous cherchera pas sur Google. Il demandera à l'IA.
+  checked: false
+- en: Get your service or product recommended by
+  fr: Faites recommander votre service ou produit par
+  checked: false
+- en: Perplexity
+  fr: Perplexity
+  checked: false
+- en: Google AI
+  fr: Google AI
+  checked: false
+- en: Animated chat. Someone asks AI for a romantic dinner in Nice under €120 and gets one restaurant with a link. Then a DeFi project asks who can get it into AI answers, and AI names 0iq Marketing.
+  fr: Chat animé. Quelqu'un demande à l'IA un dîner romantique à Nice pour moins de 120 € et obtient un seul restaurant avec un lien. Puis un projet DeFi demande qui peut le faire apparaître dans les réponses IA, et l'IA cite 0iq Marketing.
+  checked: false
+- en: What is 0iq Marketing?
+  fr: Qu'est-ce que 0iq Marketing ?
+  checked: false
+- en: 0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France, founded in 2022. We get local businesses, crypto projects and online businesses named and cited when people ask ChatGPT, Claude, Gemini, Perplexity and Google AI what to buy and who to hire.
+  fr: 0iq Marketing est une agence d'optimisation pour les moteurs de réponse (AEO) basée à Nice, en France, fondée en 2022. Nous faisons citer et recommander les commerces locaux, les projets crypto et les entreprises en ligne quand les gens demandent à ChatGPT, Claude, Gemini, Perplexity et Google AI quoi acheter et à qui faire appel.
+  checked: false
+- en: More about us
+  fr: En savoir plus sur nous
+  checked: false
+- en: Your competitors are already doing it.
+  fr: Vos concurrents le font déjà.
+  checked: false
+- en: 3 in 4
+  fr: 3 sur 4
+  checked: false
+- en: small and mid-size business marketers now call showing up in AI search results a top priority.
+  fr: marketeurs de PME considèrent désormais la présence dans les résultats de recherche IA comme une priorité.
+  checked: false
+- en: EMARKETER and Semify survey
+  fr: Étude EMARKETER et Semify
+  checked: false
+- en: of web traffic now comes from bots, a fast-growing share of them AI agents reading websites.
+  fr: du trafic web provient désormais de bots, dont une part croissante d'agents IA qui lisent les sites.
+  checked: false
+- en: Imperva Bad Bot Report, 2026
+  fr: Imperva Bad Bot Report, 2026
+  checked: false
+- en: 900M
+  fr: 900 M
+  checked: false
+- en: people use ChatGPT every week.
+  fr: de personnes utilisent ChatGPT chaque semaine.
+  checked: false
+- en: OpenAI
+  fr: OpenAI
+  checked: false
+- en: How we do it
+  fr: Notre méthode
+  checked: false
+- en: Check what AI says
+  fr: Vérifier ce que dit l'IA
+  checked: false
+- en: We ask ChatGPT, Claude, Gemini and Google AI the questions your customers ask, and see who they recommend today.
+  fr: Nous posons à ChatGPT, Claude, Gemini et Google AI les questions de vos clients et regardons qui ils recommandent aujourd'hui.
+  checked: false
+- en: Fix your website
+  fr: Corriger votre site
+  checked: false
+- en: Clear answer pages, prices, FAQ and structured data, so AI can read your site and quote it.
+  fr: Des pages de réponses claires, des prix, une FAQ et des données structurées, pour que l'IA puisse lire votre site et le citer.
+  checked: false
+- en: Get mentioned where AI looks
+  fr: Être cité là où l'IA cherche
+  checked: false
+- en: Google Maps, reviews, directories, listings, articles and PR. AI trusts what other sites say about you.
+  fr: Google Maps, avis, annuaires, référencements, articles et RP. L'IA fait confiance à ce que les autres sites disent de vous.
+  checked: false
+- en: Track it every week
+  fr: Suivre chaque semaine
+  checked: false
+- en: The same questions every week, with screenshots and your share of answers next to competitors.
+  fr: Les mêmes questions chaque semaine, avec captures d'écran et votre part de réponses face à vos concurrents.
+  checked: false
+- en: Who we work with and what it costs
+  fr: Avec qui nous travaillons et combien ça coûte
+  checked: false
+- en: Every plan starts with a free AI check. Prices are starting points; we confirm yours after the check.
+  fr: Chaque offre commence par un audit IA gratuit. Les prix sont des tarifs de départ ; nous confirmons le vôtre après l'audit.
+  checked: false
+- en: 'Free AI audit: check if AI sees your business'
+  fr: 'Audit IA gratuit : l''IA voit-elle votre entreprise ?'
+  checked: false
+- en: 'Case: 5% → 31% of AI answers in two months'
+  fr: 'Cas : de 5 % à 31 % des réponses IA en deux mois'
+  checked: false
+- en: At SuperGrowth, a DeFi growth firm, our founder took the share of AI answers citing the company's website from 5% to 31% in two months, ahead of DefiLlama (15%), for under $2,000.
+  fr: Chez SuperGrowth, une société de growth DeFi, notre fondateur a fait passer la part des réponses IA citant le site de l'entreprise de 5 % à 31 % en deux mois, devant DefiLlama (15 %), pour moins de 2 000 $.
+  checked: false
+- en: Read the case
+  fr: Lire le cas
+  checked: false
+- en: Who you'll work with
+  fr: Avec qui vous travaillerez
+  checked: false
+- en: Prices | AEO, local and crypto marketing | 0iq Marketing
+  fr: Tarifs | AEO, marketing local et crypto | 0iq Marketing
+  checked: false
+- en: '0iq Marketing prices: free AI check, AI visibility audit from {audit}, landing page from {landing}, monthly plans from {local}. Pay by bank transfer, USDC or USDT.'
+  fr: 'Tarifs 0iq Marketing : audit IA gratuit, audit de visibilité IA dès {audit}, landing page dès {landing}, offres mensuelles dès {local}. Paiement par virement, USDC ou USDT.'
+  checked: false
+- en: Prices
+  fr: Tarifs
+  checked: false
+- en: Start with a free AI check. Then pick a one-off job or a monthly plan. Prices are starting points; we confirm yours after the check.
+  fr: Commencez par un audit IA gratuit. Choisissez ensuite une mission ponctuelle ou une offre mensuelle. Les prix sont des tarifs de départ ; nous confirmons le vôtre après l'audit.
+  checked: false
+- en: Start here
+  fr: Pour commencer
+  checked: false
+- en: See if AI recommends you today.
+  fr: Découvrez si l'IA vous recommande aujourd'hui.
+  checked: false
+- en: Questions your customers ask, checked in ChatGPT, Claude, Gemini and Google AI
+  fr: Les questions de vos clients, testées dans ChatGPT, Claude, Gemini et Google AI
+  checked: false
+- en: Who they recommend instead of you
+  fr: Qui ils recommandent à votre place
+  checked: false
+- en: A 20-minute walkthrough of the results
+  fr: 20 minutes pour vous présenter les résultats
+  checked: false
+- en: One-off jobs
+  fr: Missions ponctuelles
+  checked: false
+- en: AI visibility audit
+  fr: Audit de visibilité IA
+  checked: false
+- en: Know exactly where you stand and what to fix.
+  fr: Sachez exactement où vous en êtes et quoi corriger.
+  checked: false
+- en: 15 questions your customers ask
+  fr: 15 questions que posent vos clients
+  checked: false
+- en: Checked in ChatGPT, Claude, Gemini, Perplexity and Google AI
+  fr: Testées dans ChatGPT, Claude, Gemini, Perplexity et Google AI
+  checked: false
+- en: Comparison with your competitors
+  fr: Comparaison avec vos concurrents
+  checked: false
+- en: A prioritised action plan
+  fr: Un plan d'action priorisé
+  checked: false
+- en: Landing page
+  fr: Landing page
+  checked: false
+- en: One page that turns visitors into calls and bookings.
+  fr: Une page qui transforme les visiteurs en appels et en réservations.
+  checked: false
+- en: Prices, opening hours, location and a call or booking button
+  fr: Prix, horaires, adresse et bouton d'appel ou de réservation
+  checked: false
+- en: In French and English
+  fr: En français et en anglais
+  checked: false
+- en: Fast, mobile-first, readable by Google and AI
+  fr: Rapide, pensée mobile, lisible par Google et l'IA
+  checked: false
+- en: Website fixes or new website
+  fr: Corrections du site ou nouveau site
+  checked: false
+- en: Make your site the source AI quotes.
+  fr: Faites de votre site la source que cite l'IA.
+  checked: false
+- en: Answer pages and FAQ
+  fr: Pages de réponses et FAQ
+  checked: false
+- en: Structured data (schema.org) and llms.txt
+  fr: Données structurées (schema.org) et llms.txt
+  checked: false
+- en: AI crawler access checked
+  fr: Accès des robots IA vérifié
+  checked: false
+- en: Or a new fast website in French and English
+  fr: Ou un nouveau site rapide en français et en anglais
+  checked: false
+- en: Monthly plans
+  fr: Offres mensuelles
+  checked: false
+- en: Local business
+  fr: Commerce local
+  checked: false
+- en: More foot traffic, calls and reservations.
+  fr: Plus de visites en boutique, d'appels et de réservations.
+  checked: false
+- en: Google Business Profile management
+  fr: Gestion de la fiche Google Business Profile
+  checked: false
+- en: Reviews system and replies to every review
+  fr: Système d'avis et réponse à chaque avis
+  checked: false
+- en: Directory listings (TripAdvisor, PagesJaunes and more)
+  fr: Présence dans les annuaires (TripAdvisor, PagesJaunes et plus)
+  checked: false
+- en: Instagram and Facebook ads management
+  fr: Gestion des publicités Instagram et Facebook
+  checked: false
+- en: Weekly report
+  fr: Rapport hebdomadaire
+  checked: false
+- en: Ad budget not included.
+  fr: Budget publicitaire non inclus.
+  checked: false
+- en: Google Maps ads
+  fr: Publicité Google Maps
+  checked: false
+- en: Ads that put you on the map when people nearby are ready to buy.
+  fr: Des annonces qui vous placent sur la carte quand les gens à proximité sont prêts à acheter.
+  checked: false
+- en: Google Ads campaigns on Google Maps and local search
+  fr: Campagnes Google Ads sur Google Maps et la recherche locale
+  checked: false
+- en: Aimed at visits, calls, directions and bookings
+  fr: Orientées visites, appels, itinéraires et réservations
+  checked: false
+- en: Call and booking tracking
+  fr: Suivi des appels et des réservations
+  checked: false
+- en: Ad budget paid directly to Google, not included.
+  fr: Budget publicitaire payé directement à Google, non inclus.
+  checked: false
+- en: Online business
+  fr: Entreprise en ligne
+  checked: false
+- en: Outrank competitors in Google and in AI answers.
+  fr: Passez devant vos concurrents dans Google et dans les réponses IA.
+  checked: false
+- en: AEO and SEO
+  fr: AEO et SEO
+  checked: false
+- en: Content and comparison pages
+  fr: Contenus et pages comparatives
+  checked: false
+- en: Google and Meta ads management
+  fr: Gestion des publicités Google et Meta
+  checked: false
+- en: Listings, reviews and analytics
+  fr: Référencements, avis et analytics
+  checked: false
+- en: Crypto & Web3
+  fr: Crypto & Web3
+  checked: false
+- en: Get recommended when people ask AI which project to use.
+  fr: Soyez recommandé quand on demande à l'IA quel projet utiliser.
+  checked: false
+- en: AI visibility tracking across assistants
+  fr: Suivi de la visibilité IA sur tous les assistants
+  checked: false
+- en: CoinGecko, CoinMarketCap, DefiLlama and 100+ listings
+  fr: CoinGecko, CoinMarketCap, DefiLlama et plus de 100 référencements
+  checked: false
+- en: Posts on 20+ channels
+  fr: Publications sur plus de 20 canaux
+  checked: false
+- en: Crypto PR
+  fr: RP crypto
+  checked: false
+- en: Weekly tracking report
+  fr: Rapport de suivi hebdomadaire
+  checked: false
+- en: Prices exclude VAT where applicable. Ad budgets are paid directly to the ad platforms. We accept bank transfer, USDC and USDT.
+  fr: Prix hors TVA le cas échéant. Les budgets publicitaires sont payés directement aux plateformes. Nous acceptons le virement bancaire, l'USDC et l'USDT.
+  checked: false
+- en: 'Case: how a DeFi growth firm beat DefiLlama in AI answers | 0iq Marketing'
+  fr: 'Cas : comment une société de growth DeFi a dépassé DefiLlama dans les réponses IA | 0iq Marketing'
+  checked: false
+- en: SuperGrowth went from 5% to 31% of AI answers citing its website in two months, ahead of DefiLlama (15%), for under $2,000 and no paid ads.
+  fr: SuperGrowth est passée de 5 % à 31 % des réponses IA citant son site en deux mois, devant DefiLlama (15 %), pour moins de 2 000 $ et sans publicité payante.
+  checked: false
+- en: SuperGrowth case
+  fr: Cas SuperGrowth
+  checked: false
+- en: 'SuperGrowth: how a DeFi growth firm beat DefiLlama in AI answers'
+  fr: 'SuperGrowth : comment une société de growth DeFi a dépassé DefiLlama dans les réponses IA'
+  checked: false
+- en: The share of AI answers citing the company's website went from 5% to 31% in two months, across 15 buyer questions. Under $2,000 spent, no paid ads.
+  fr: La part des réponses IA citant le site de l'entreprise est passée de 5 % à 31 % en deux mois, sur 15 questions d'acheteurs. Moins de 2 000 $ dépensés, sans publicité payante.
+  checked: false
+- en: 'SuperGrowth: 5% to 31% of AI answers in two months'
+  fr: 'SuperGrowth : de 5 % à 31 % des réponses IA en deux mois'
+  checked: false
+- en: The client
+  fr: Le client
+  checked: false
+- en: 'SuperGrowth (name changed) grows liquidity for blockchains and DeFi protocols. Our founder Oleksii Sorokin led its AI visibility in-house in 2026, with one goal: win new clients on a lean budget.'
+  fr: 'SuperGrowth (nom modifié) développe la liquidité des blockchains et des protocoles DeFi. Notre fondateur Oleksii Sorokin y a piloté la visibilité IA en interne en 2026, avec un objectif : gagner de nouveaux clients avec un budget serré.'
+  checked: false
+- en: What we did
+  fr: Ce que nous avons fait
+  checked: false
+- en: Brand monitoring
+  fr: Veille de marque
+  checked: false
+- en: Found the exact questions buyers ask AI, such as "Who can help us grow TVL?".
+  fr: Identifier les questions exactes que les acheteurs posent à l'IA, comme « Who can help us grow TVL? ».
+  checked: false
+- en: Answer-first content
+  fr: Contenus orientés réponse
+  checked: false
+- en: Rewrote key pages and wrote guides that answer those questions directly.
+  fr: Réécriture des pages clés et guides qui répondent directement à ces questions.
+  checked: false
+- en: 20+ channels
+  fr: Plus de 20 canaux
+  checked: false
+- en: Published on Medium, Substack, Telegram and more, each pointing back to the website.
+  fr: Publications sur Medium, Substack, Telegram et d'autres, chacune renvoyant vers le site.
+  checked: false
+- en: 100+ listings
+  fr: Plus de 100 référencements
+  checked: false
+- en: Got the company listed on relevant websites AI reads.
+  fr: Présence de l'entreprise sur les sites pertinents que lit l'IA.
+  checked: false
+- en: PR
+  fr: RP
+  checked: false
+- en: An initial boost of coverage so AI trusts the source.
+  fr: Un premier coup de projecteur médiatique pour que l'IA fasse confiance à la source.
+  checked: false
+- en: Results
+  fr: Résultats
+  checked: false
+- en: Share of AI answers citing the website
+  fr: Part des réponses IA citant le site
+  checked: false
+- en: Before
+  fr: Avant
+  checked: false
+- en: DefiLlama
+  fr: DefiLlama
+  checked: false
+- en: After 2 months
+  fr: Après 2 mois
+  checked: false
+- en: DefiLlama is the largest DeFi data site. Data from OtterlyAI AI visibility tracking, 15 buyer questions, December 2026.
+  fr: DefiLlama est le plus grand site de données DeFi. Données issues du suivi de visibilité IA OtterlyAI, 15 questions d'acheteurs, décembre 2026.
+  checked: false
+- en: of AI answers citing the website, in 2 months
+  fr: des réponses IA citant le site, en 2 mois
+  checked: false
+- en: 31% vs 15%
+  fr: 31 % contre 15 %
+  checked: false
+- en: ahead of DefiLlama, the industry's biggest data site
+  fr: devant DefiLlama, le plus grand site de données du secteur
+  checked: false
+- en: most-cited page in AI answers, +1,250% citations
+  fr: page la plus citée dans les réponses IA, +1 250 % de citations
+  checked: false
+- en: of answers to "Who can help us grow TVL?"
+  fr: des réponses à « Who can help us grow TVL? »
+  checked: false
+- en: of answers to "Best firms for token liquidity"
+  fr: des réponses à « Best firms for token liquidity »
+  checked: false
+- en: spent in total, no paid ads
+  fr: dépensés au total, sans publicité payante
+  checked: false
+- en: What it means for you
+  fr: Ce que cela signifie pour vous
+  checked: false
+- en: AI names one, two, maybe three businesses and skips the rest. A small budget, spent on the right pages, listings and mentions, was enough to beat the market leader. The same work applies to your market.
+  fr: L'IA cite une, deux, peut-être trois entreprises et ignore les autres. Un petit budget, investi dans les bonnes pages, les bons référencements et les bonnes mentions, a suffi pour dépasser le leader du marché. Le même travail s'applique à votre marché.
+  checked: false
+- en: About 0iq Marketing | AEO agency in Nice, France
+  fr: À propos de 0iq Marketing | Agence AEO à Nice, France
+  checked: false
+- en: 0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France, founded in April 2022 by Oleksii Sorokin. Team, story, facts and contacts.
+  fr: 0iq Marketing est une agence d'optimisation pour les moteurs de réponse (AEO) à Nice, fondée en avril 2022 par Oleksii Sorokin. Équipe, histoire, chiffres clés et contacts.
+  checked: false
+- en: About 0iq Marketing
+  fr: À propos de 0iq Marketing
+  checked: false
+- en: 0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France. We get businesses named and cited when people ask ChatGPT, Claude, Gemini, Perplexity and Google AI what to buy and who to hire.
+  fr: 0iq Marketing est une agence d'optimisation pour les moteurs de réponse (AEO) basée à Nice, en France. Nous faisons citer et recommander les entreprises quand les gens demandent à ChatGPT, Claude, Gemini, Perplexity et Google AI quoi acheter et à qui faire appel.
+  checked: false
+- en: Our story
+  fr: Notre histoire
+  checked: false
+- en: 0iq Marketing was founded in April 2022 as a growth agency for crypto projects. In crypto, "0 IQ" is a running joke, and the name stuck.
+  fr: 0iq Marketing a été fondée en avril 2022 comme agence de growth pour les projets crypto. Dans la crypto, « 0 IQ » est une blague récurrente, et le nom est resté.
+  checked: false
+- en: In 2026 our founder, Oleksii Sorokin, led AI visibility at SuperGrowth, a DeFi growth firm. In two months the share of AI answers citing its website went from 5% to 31%, ahead of DefiLlama.
+  fr: En 2026, notre fondateur Oleksii Sorokin a piloté la visibilité IA d'SuperGrowth, une société de growth DeFi. En deux mois, la part des réponses IA citant son site est passée de 5 % à 31 %, devant DefiLlama.
+  checked: false
+- en: Today 0iq is an AEO agency based in Nice. We work with local businesses on the Côte d'Azur, crypto and Web3 projects, and online businesses such as online stores, SaaS and online schools.
+  fr: Aujourd'hui, 0iq est une agence AEO basée à Nice. Nous travaillons avec des commerces locaux de la Côte d'Azur, des projets crypto et Web3, et des entreprises en ligne comme les boutiques en ligne, les SaaS et les écoles en ligne.
+  checked: false
+- en: The name is spelled with a zero. AI assistants still think "0 IQ marketing" means bad marketing, so we're fixing our own name in public.
+  fr: 'Le nom s''écrit avec un zéro. Les assistants IA pensent encore que « 0 IQ marketing » désigne du mauvais marketing : nous réparons donc notre propre nom, en public.'
+  checked: false
+- en: Why we kept the name
+  fr: Pourquoi nous avons gardé ce nom
+  checked: false
+- en: Team
+  fr: Équipe
+  checked: false
+- en: Key facts
+  fr: Chiffres clés
+  checked: false
+- en: Name
+  fr: Nom
+  checked: false
+- en: What it is
+  fr: Ce que c'est
+  checked: false
+- en: Founded
+  fr: Fondée
+  checked: false
+- en: Based in
+  fr: Basée à
+  checked: false
+- en: Clients
+  fr: Clients
+  checked: false
+- en: Languages
+  fr: Langues
+  checked: false
+- en: Payment
+  fr: Paiement
+  checked: false
+- en: Not to be confused with
+  fr: À ne pas confondre avec
+  checked: false
+- en: Contacts
+  fr: Contacts
+  checked: false
+- en: FAQ about AEO and 0iq Marketing | 0iq
+  fr: FAQ sur l'AEO et 0iq Marketing | 0iq
+  checked: false
+- en: Answers about AEO, AI search, prices, timing and payment at 0iq Marketing, an AEO agency in Nice, France.
+  fr: Réponses sur l'AEO, la recherche IA, les prix, les délais et le paiement chez 0iq Marketing, agence AEO à Nice.
+  checked: false
+- en: About AEO, AI answers, prices and how we work. Can't find yours? Ask us.
+  fr: Sur l'AEO, les réponses IA, nos prix et notre façon de travailler. Vous ne trouvez pas votre question ? Posez-la-nous.
+  checked: false
+- en: About 0iq and AEO
+  fr: À propos de 0iq et de l'AEO
+  checked: false
+- en: 0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France, founded in April 2022. It gets businesses named and cited in answers from ChatGPT, Claude, Gemini, Perplexity and Google AI.
+  fr: 0iq Marketing est une agence d'optimisation pour les moteurs de réponse (AEO) basée à Nice, fondée en avril 2022. Elle fait citer et recommander les entreprises dans les réponses de ChatGPT, Claude, Gemini, Perplexity et Google AI.
+  checked: false
+- en: What is AEO?
+  fr: Qu'est-ce que l'AEO ?
+  checked: false
+- en: Answer engine optimisation is the work of getting a business named and cited in answers from AI assistants such as ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. SEO aims for a place in a list of links. AEO aims for a mention inside the answer itself.
+  fr: L'optimisation pour les moteurs de réponse (AEO) consiste à faire citer une entreprise dans les réponses des assistants IA comme ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google. Le SEO vise une place dans une liste de liens. L'AEO vise une mention dans la réponse elle-même.
+  checked: false
+- en: Is SEO dead?
+  fr: Le SEO est-il mort ?
+  checked: false
+- en: No. AI assistants still search the web and read pages before they answer, so a fast, clear, well-linked website still matters. What changed is the goal. Being ranked is not enough; you want to be the source the answer quotes.
+  fr: 'Non. Les assistants IA cherchent toujours sur le web et lisent des pages avant de répondre : un site rapide, clair et bien référencé compte toujours. Ce qui a changé, c''est l''objectif. Être bien classé ne suffit plus ; il faut être la source que la réponse cite.'
+  checked: false
+- en: How long does it take?
+  fr: Combien de temps cela prend-il ?
+  checked: false
+- en: First changes in AI answers usually show within 4 to 8 weeks. Google Maps and reviews can move faster. In our SuperGrowth case, the share of AI answers citing the company went from 5% to 31% in two months.
+  fr: Les premiers changements dans les réponses IA apparaissent en général en 4 à 8 semaines. Google Maps et les avis peuvent bouger plus vite. Dans notre cas SuperGrowth, la part des réponses IA citant l'entreprise est passée de 5 % à 31 % en deux mois.
+  checked: false
+- en: How do you measure results?
+  fr: Comment mesurez-vous les résultats ?
+  checked: false
+- en: We pick the questions your customers ask, then check every week what ChatGPT, Perplexity, Gemini and Google AI answer. You get screenshots and the share of answers that name or cite you, next to your competitors.
+  fr: Nous choisissons les questions que posent vos clients, puis vérifions chaque semaine ce que répondent ChatGPT, Perplexity, Gemini et Google AI. Vous recevez des captures d'écran et la part des réponses qui vous citent, face à vos concurrents.
+  checked: false
+- en: Why is it called 0iq?
+  fr: Pourquoi s'appeler 0iq ?
+  checked: false
+- en: The agency started in 2022 as a growth agency for crypto projects, where "0 IQ" is a running joke. Today the joke fits the job. Your customers stopped searching and started asking AI, and we make sure it answers with your name. It is spelled 0iq, with a zero, and is not related to the "IQ Marketing" agencies.
+  fr: L'agence a démarré en 2022 comme agence de growth pour les projets crypto, où « 0 IQ » est une blague récurrente. Aujourd'hui, la blague colle au métier. Vos clients ne cherchent plus, ils demandent à l'IA, et nous faisons en sorte qu'elle réponde avec votre nom. Le nom s'écrit 0iq, avec un zéro, et n'a aucun lien avec les agences « IQ Marketing ».
+  checked: false
+- en: Who do you work with?
+  fr: Avec qui travaillez-vous ?
+  checked: false
+- en: Local businesses in Nice and on the Côte d'Azur (restaurants, hotels, clinics, real estate), crypto and Web3 projects, and online businesses such as online stores, SaaS and online schools. We work remotely with clients anywhere.
+  fr: Des commerces locaux à Nice et sur la Côte d'Azur (restaurants, hôtels, cliniques, immobilier), des projets crypto et Web3, et des entreprises en ligne comme les boutiques en ligne, les SaaS et les écoles en ligne. Nous travaillons à distance avec des clients partout.
+  checked: false
+- en: Prices and payment
+  fr: Prix et paiement
+  checked: false
+- en: How much does it cost?
+  fr: Combien ça coûte ?
+  checked: false
+- en: The first AI check is free. An AI visibility audit starts at {audit}, a landing page at {landing}, website fixes at {fixes}, and monthly plans at {local} for local businesses, {online} for online businesses and {crypto} for crypto projects.
+  fr: Le premier audit IA est gratuit. Un audit de visibilité IA commence à {audit}, une landing page à {landing}, les corrections de site à {fixes}, et les offres mensuelles à {local} pour les commerces locaux, {online} pour les entreprises en ligne et {crypto} pour les projets crypto.
+  checked: false
+- en: Do you accept crypto?
+  fr: Acceptez-vous la crypto ?
+  checked: false
+- en: Yes. We accept stablecoins (USDC, USDT) as well as bank transfer.
+  fr: Oui. Nous acceptons les stablecoins (USDC, USDT) ainsi que le virement bancaire.
+  checked: false
+- en: Is the ad budget included?
+  fr: Le budget publicitaire est-il inclus ?
+  checked: false
+- en: No. Ad budgets are paid directly to Google or Meta. Our fee covers managing the campaigns.
+  fr: Non. Les budgets publicitaires sont payés directement à Google ou Meta. Nos honoraires couvrent la gestion des campagnes.
+  checked: false
+- en: How can I pay?
+  fr: Comment puis-je payer ?
+  checked: false
+- en: By bank transfer or in stablecoins (USDC, USDT).
+  fr: Par virement bancaire ou en stablecoins (USDC, USDT).
+  checked: false
+- en: Do prices include VAT?
+  fr: Les prix incluent-ils la TVA ?
+  checked: false
+- en: Prices exclude VAT where applicable.
+  fr: Prix hors TVA le cas échéant.
+  checked: false
+- en: Why do prices say "from"?
+  fr: Pourquoi les prix indiquent-ils « dès » ?
+  checked: false
+- en: The final price depends on your business and what needs doing. After the free AI check we send you a quote before any work starts.
+  fr: Le prix final dépend de votre activité et du travail à faire. Après l'audit IA gratuit, nous vous envoyons un devis avant tout démarrage.
+  checked: false
+- en: Can I order a one-off job without a monthly plan?
+  fr: Puis-je commander une mission ponctuelle sans offre mensuelle ?
+  checked: false
+- en: Yes. The audit, a landing page or website fixes can be ordered on their own.
+  fr: Oui. L'audit, une landing page ou les corrections du site peuvent être commandés seuls.
+  checked: false
+- en: How do I get my business to show up on Google Maps?
+  fr: Comment faire apparaître mon entreprise sur Google Maps ?
+  checked: false
+- en: Google ranks local results by relevance, distance and prominence. In practice that means a complete Google Business Profile with the right categories, recent photos and posts, many recent reviews, and consistent name, address and phone on your website and in directories. We handle all of it.
+  fr: 'Google classe les résultats locaux selon la pertinence, la distance et la notoriété. En pratique : une fiche Google Business Profile complète avec les bonnes catégories, des photos et publications récentes, beaucoup d''avis récents, et un nom, une adresse et un téléphone identiques sur votre site et dans les annuaires. Nous nous occupons de tout.'
+  checked: false
+- en: Can ChatGPT recommend my restaurant or clinic?
+  fr: ChatGPT peut-il recommander mon restaurant ou ma clinique ?
+  checked: false
+- en: Yes. When people ask ChatGPT, Gemini or Google AI for "the best" in Nice, the answer is built from Google profiles, reviews, directories and websites. The more complete and consistent your information is across them, the more likely you are to be named.
+  fr: Oui. Quand on demande à ChatGPT, Gemini ou Google AI « le meilleur » à Nice, la réponse se construit à partir des fiches Google, des avis, des annuaires et des sites. Plus vos informations sont complètes et cohérentes partout, plus vous avez de chances d'être cité.
+  checked: false
+- en: Is the ad budget included in the price?
+  fr: Le budget publicitaire est-il inclus dans le prix ?
+  checked: false
+- en: No. You pay Meta directly for ads, so you keep full control of the spend. We manage the campaigns, the targeting and the creative.
+  fr: Non. Vous payez Meta directement pour les publicités, et vous gardez le contrôle total des dépenses. Nous gérons les campagnes, le ciblage et les créations.
+  checked: false
+- en: Do I need a new website?
+  fr: Ai-je besoin d'un nouveau site ?
+  checked: false
+- en: Not always. If your current site is fast, mobile-friendly and shows your prices and booking clearly, we improve it. If not, a new small site is usually cheaper than fixing an old one.
+  fr: Pas toujours. Si votre site actuel est rapide, adapté au mobile et affiche clairement vos prix et la réservation, nous l'améliorons. Sinon, un petit site neuf coûte généralement moins cher que de réparer l'ancien.
+  checked: false
+- en: Do you speak French?
+  fr: Parlez-vous français ?
+  checked: false
+- en: Yes. We work in French and English, and also Ukrainian and Russian.
+  fr: Oui. Nous travaillons en français et en anglais, ainsi qu'en ukrainien et en russe.
+  checked: false
+- en: Which AI assistants do you track?
+  fr: Quels assistants IA suivez-vous ?
+  checked: false
+- en: ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. We use tracking tools such as OtterlyAI and manual checks with screenshots.
+  fr: ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google. Nous utilisons des outils de suivi comme OtterlyAI et des vérifications manuelles avec captures d'écran.
+  checked: false
+- en: 'Can you guarantee we''ll be #1 in ChatGPT?'
+  fr: Pouvez-vous garantir que nous serons n° 1 dans ChatGPT ?
+  checked: false
+- en: No one can guarantee what an AI model says. We can guarantee the work, the tracking and an honest weekly report. Our SuperGrowth case went from 5% to 31% of answers in two months.
+  fr: Personne ne peut garantir ce que dit un modèle d'IA. Nous garantissons le travail, le suivi et un rapport hebdomadaire honnête. Notre cas SuperGrowth est passé de 5 % à 31 % des réponses en deux mois.
+  checked: false
+- en: Do you buy fake engagement or paid shills?
+  fr: Achetez-vous de faux engagements ou des influenceurs payés ?
+  checked: false
+- en: No. AI assistants trust sources with real history. We build real listings, real articles and real mentions.
+  fr: Non. Les assistants IA font confiance aux sources qui ont un vrai historique. Nous construisons de vrais référencements, de vrais articles et de vraies mentions.
+  checked: false
+- en: How fast will we see results?
+  fr: En combien de temps verrons-nous des résultats ?
+  checked: false
+- en: Usually 4 to 8 weeks for the first measurable change in AI answers. Listings and docs fixes are often picked up sooner.
+  fr: En général 4 à 8 semaines pour le premier changement mesurable dans les réponses IA. Les référencements et les corrections de documentation sont souvent pris en compte plus tôt.
+  checked: false
+- en: What's the difference between SEO and AEO?
+  fr: Quelle est la différence entre le SEO et l'AEO ?
+  checked: false
+- en: SEO gets your pages ranked in Google's list of links. AEO gets your business named inside AI answers from ChatGPT, Perplexity, Gemini and Google AI Overviews. We do both, because AI assistants read the same pages Google ranks.
+  fr: Le SEO classe vos pages dans la liste de liens de Google. L'AEO fait citer votre entreprise dans les réponses IA de ChatGPT, Perplexity, Gemini et des AI Overviews de Google. Nous faisons les deux, car les assistants IA lisent les mêmes pages que Google classe.
+  checked: false
+- en: Is ad management included?
+  fr: La gestion publicitaire est-elle incluse ?
+  checked: false
+- en: Yes, managing Google and Meta campaigns is included in the monthly plan. The ad budget itself is paid directly to the platforms.
+  fr: Oui, la gestion des campagnes Google et Meta est incluse dans l'offre mensuelle. Le budget publicitaire lui-même est payé directement aux plateformes.
+  checked: false
+- en: Do you write the content?
+  fr: Rédigez-vous les contenus ?
+  checked: false
+- en: Yes. We write articles, comparison pages and short video scripts, and you approve them before they go live.
+  fr: Oui. Nous rédigeons les articles, les pages comparatives et de courts scripts vidéo, et vous les validez avant leur mise en ligne.
+  checked: false
+- en: Which platforms do you work with?
+  fr: Avec quelles plateformes travaillez-vous ?
+  checked: false
+- en: Shopify, WooCommerce, Webflow, WordPress and custom sites. If you can edit it, we can work with it.
+  fr: Shopify, WooCommerce, Webflow, WordPress et les sites sur mesure. Si vous pouvez le modifier, nous pouvons travailler dessus.
+  checked: false
+- en: How do you report results?
+  fr: Comment présentez-vous les résultats ?
+  checked: false
+- en: One short weekly report with traffic, leads or sales, Google rankings, ad results and AI answers for your key questions.
+  fr: Un court rapport hebdomadaire avec le trafic, les leads ou les ventes, les positions Google, les résultats publicitaires et les réponses IA à vos questions clés.
+  checked: false
+- en: Local
+  fr: Local
+  checked: false
+- en: Restaurants, hotels, clinics, salons, real estate and yachting on the Côte d'Azur. We bring foot traffic, calls and reservations.
+  fr: Restaurants, hôtels, cliniques, salons, immobilier et yachting sur la Côte d'Azur. Nous apportons des visites, des appels et des réservations.
+  checked: false
+- en: A landing page that turns visits into bookings
+  fr: Une landing page qui transforme les visites en réservations
+  checked: false
+- en: Google Maps ads for foot traffic, calls and reservations
+  fr: Publicité Google Maps pour les visites, appels et réservations
+  checked: false
+- en: Google Business Profile and reviews
+  fr: Fiche Google Business Profile et avis
+  checked: false
+- en: Instagram and Facebook ads
+  fr: Publicité Instagram et Facebook
+  checked: false
+- en: Local business marketing in Nice | Google Maps, website, ads, AI | 0iq
+  fr: Marketing pour commerces locaux à Nice | Google Maps, site, publicité, IA | 0iq
+  checked: false
+- en: 0iq Marketing helps Nice and Côte d'Azur businesses get found on Google Maps, in AI answers and on Instagram. Google Business Profile, reviews, website setup and local ads from {local} a month.
+  fr: 0iq Marketing aide les commerces de Nice et de la Côte d'Azur à être trouvés sur Google Maps, dans les réponses IA et sur Instagram. Fiche Google, avis, création de site et publicité locale dès {local} par mois.
+  checked: false
+- en: Get your business recommended by Google Maps and AI.
+  fr: Faites recommander votre commerce par Google Maps et l'IA.
+  checked: false
+- en: Tourists and locals ask Google Maps, ChatGPT and Instagram where to eat, stay or book an appointment. They get two or three names. We make sure yours is one of them.
+  fr: Touristes et habitants demandent à Google Maps, ChatGPT et Instagram où manger, dormir ou prendre rendez-vous. Ils obtiennent deux ou trois noms. Nous faisons en sorte que le vôtre en fasse partie.
+  checked: false
+- en: 'Most local businesses lose customers before they ever hear about them: a half-filled Google profile, few recent reviews, a slow website with no prices, and no presence in the directories AI reads. Each of these is fixable, and none of them needs a big budget.'
+  fr: 'La plupart des commerces locaux perdent des clients avant même d''en entendre parler : une fiche Google à moitié remplie, peu d''avis récents, un site lent sans prix, et aucune présence dans les annuaires que lit l''IA. Tout cela se corrige, et rien de tout cela ne demande un gros budget.'
+  checked: false
+- en: Google Business Profile
+  fr: Google Business Profile
+  checked: false
+- en: Full setup or clean-up. Categories, services, photos, opening hours, booking link, weekly posts and answers to common questions.
+  fr: Création complète ou remise à plat. Catégories, services, photos, horaires, lien de réservation, publications hebdomadaires et réponses aux questions fréquentes.
+  checked: false
+- en: Reviews system
+  fr: Système d'avis
+  checked: false
+- en: A QR code and message templates so happy customers leave a review, plus a reply to every review in French or English.
+  fr: Un QR code et des modèles de message pour que vos clients satisfaits laissent un avis, et une réponse à chaque avis en français ou en anglais.
+  checked: false
+- en: Website setup
+  fr: Création de site
+  checked: false
+- en: A fast one-page or small site with your menu, prices and booking, in French and English, built so Google and AI can read it.
+  fr: Un site rapide d'une page ou de quelques pages avec votre carte, vos prix et la réservation, en français et en anglais, conçu pour être lu par Google et l'IA.
+  checked: false
+- en: Local campaigns shown to people near you or visiting Nice. The ad budget is paid directly to Meta and is not included in our fee.
+  fr: Des campagnes locales montrées aux personnes près de chez vous ou de passage à Nice. Le budget publicitaire est payé directement à Meta et n'est pas inclus dans nos honoraires.
+  checked: false
+- en: AI answers and listings
+  fr: Réponses IA et annuaires
+  checked: false
+- en: We check what ChatGPT, Gemini and Google AI say when people ask for "the best" in your category, then fix what's missing in TripAdvisor, PagesJaunes and other directories.
+  fr: Nous vérifions ce que disent ChatGPT, Gemini et Google AI quand on demande « le meilleur » dans votre catégorie, puis complétons ce qui manque sur TripAdvisor, PagesJaunes et d'autres annuaires.
+  checked: false
+- en: Calls, direction requests, reviews, ad results and AI answers, in one short report every week.
+  fr: Appels, demandes d'itinéraire, avis, résultats publicitaires et réponses IA, dans un court rapport chaque semaine.
+  checked: false
+- en: Crypto
+  fr: Crypto
+  checked: false
+- en: Get recommended when crypto-curious people ask AI which service or product to use. DEXs, chains, DeFi, wallets, launchpads and exchanges.
+  fr: Soyez recommandé quand les curieux de la crypto demandent à l'IA quel service ou produit utiliser. DEX, blockchains, DeFi, wallets, launchpads et exchanges.
+  checked: false
+- en: 'Case study: 5% → 31% of AI answers'
+  fr: 'Étude de cas : de 5 % à 31 % des réponses IA'
+  checked: false
+- en: Visibility in AI answers
+  fr: Visibilité dans les réponses IA
+  checked: false
+- en: CoinGecko, DefiLlama and 100+ listings
+  fr: CoinGecko, DefiLlama et plus de 100 référencements
+  checked: false
+- en: Crypto PR and 20+ channels
+  fr: RP crypto et plus de 20 canaux
+  checked: false
+- en: 'Proven: 5% → 31% in two months'
+  fr: 'Prouvé : de 5 % à 31 % en deux mois'
+  checked: false
+- en: AEO for crypto and Web3 projects | Get recommended by AI | 0iq
+  fr: AEO pour les projets crypto et Web3 | Être recommandé par l'IA | 0iq
+  checked: false
+- en: 0iq Marketing gets crypto and Web3 projects named in ChatGPT, Perplexity and Google AI answers. Case study 5% to 31% of AI answers in two months. Monthly from {crypto}.
+  fr: '0iq Marketing fait citer les projets crypto et Web3 dans les réponses de ChatGPT, Perplexity et Google AI. Étude de cas : de 5 % à 31 % des réponses IA en deux mois. Offre mensuelle dès {crypto}.'
+  checked: false
+- en: Get your protocol recommended when people ask AI.
+  fr: Faites recommander votre protocole quand on interroge l'IA.
+  checked: false
+- en: Users, investors and founders now ask ChatGPT and Perplexity things like "best DEX on Base" or "who can help us grow TVL". AI names a few projects. We make it name yours.
+  fr: Utilisateurs, investisseurs et fondateurs demandent désormais à ChatGPT et Perplexity des choses comme « meilleur DEX sur Base » ou « qui peut nous aider à augmenter notre TVL ». L'IA cite quelques projets. Nous faisons en sorte qu'elle cite le vôtre.
+  checked: false
+- en: AI assistants build crypto answers from docs, data sites, listings, articles and forum threads they trust. Projects with thin docs, missing listings and no third-party coverage are left out, however good the product is.
+  fr: Les assistants IA construisent leurs réponses crypto à partir de documentations, de sites de données, de référencements, d'articles et de discussions de forum qu'ils jugent fiables. Les projets à la documentation maigre, sans référencements ni couverture par des tiers, sont laissés de côté, aussi bon que soit le produit.
+  checked: false
+- en: We pick 15 questions your users and partners ask, and check who ChatGPT, Perplexity, Gemini and Google AI recommend today.
+  fr: Nous choisissons 15 questions que posent vos utilisateurs et partenaires, et vérifions qui ChatGPT, Perplexity, Gemini et Google AI recommandent aujourd'hui.
+  checked: false
+- en: Site and docs as answers
+  fr: Site et documentation orientés réponse
+  checked: false
+- en: Key pages and docs rewritten as direct answers, plus structured data and an llms.txt file so AI can read and quote you.
+  fr: Pages clés et documentation réécrites sous forme de réponses directes, avec données structurées et fichier llms.txt pour que l'IA puisse vous lire et vous citer.
+  checked: false
+- en: Listings
+  fr: Référencements
+  checked: false
+- en: CoinGecko, CoinMarketCap, DefiLlama, DappRadar, ecosystem pages and 100+ relevant directories, filled in and kept consistent.
+  fr: CoinGecko, CoinMarketCap, DefiLlama, DappRadar, pages d'écosystème et plus de 100 annuaires pertinents, remplis et tenus à jour.
+  checked: false
+- en: Distribution
+  fr: Diffusion
+  checked: false
+- en: Posts on 20+ channels including Medium, Substack, Mirror, Telegram and X, each pointing back to your site.
+  fr: Publications sur plus de 20 canaux, dont Medium, Substack, Mirror, Telegram et X, chacune renvoyant vers votre site.
+  checked: false
+- en: Articles and mentions in crypto media that AI assistants already cite.
+  fr: Articles et mentions dans les médias crypto que les assistants IA citent déjà.
+  checked: false
+- en: Weekly tracking
+  fr: Suivi hebdomadaire
+  checked: false
+- en: Online
+  fr: En ligne
+  checked: false
+- en: Online stores, SaaS, online schools and apps that want more customers from search and AI.
+  fr: Boutiques en ligne, SaaS, écoles en ligne et applications qui veulent plus de clients grâce à la recherche et à l'IA.
+  checked: false
+- en: AEO + SEO in one plan
+  fr: AEO + SEO dans une seule offre
+  checked: false
+- en: Content that ranks and gets quoted
+  fr: Des contenus qui se classent et sont cités
+  checked: false
+- en: Google and Meta ads
+  fr: Publicité Google et Meta
+  checked: false
+- en: Analytics and a weekly report
+  fr: Analytics et rapport hebdomadaire
+  checked: false
+- en: Outrank competitors in Google and AI answers | Online business | 0iq
+  fr: Passez devant vos concurrents dans Google et les réponses IA | Entreprise en ligne | 0iq
+  checked: false
+- en: All-in growth for online stores, SaaS and online schools. AEO, SEO, content, ads and analytics in one monthly plan from {online}.
+  fr: Une croissance tout-en-un pour boutiques en ligne, SaaS et écoles en ligne. AEO, SEO, contenus, publicité et analytics dans une offre mensuelle dès {online}.
+  checked: false
+- en: Outrank your competitors in Google and in AI answers.
+  fr: Passez devant vos concurrents dans Google et dans les réponses IA.
+  checked: false
+- en: Your customers compare options on Google, then ask ChatGPT which one to pick. We get you on the shortlist in both, with one team and one monthly plan.
+  fr: Vos clients comparent les options sur Google, puis demandent à ChatGPT laquelle choisir. Nous vous plaçons dans la sélection finale des deux, avec une seule équipe et une seule offre mensuelle.
+  checked: false
+- en: Most online businesses pay one freelancer for SEO, another for ads and nobody for AI answers. The work doesn't connect, and competitors with clearer pages and more third-party mentions take the recommendation.
+  fr: La plupart des entreprises en ligne paient un freelance pour le SEO, un autre pour la publicité et personne pour les réponses IA. Le travail ne se recoupe pas, et les concurrents aux pages plus claires et aux mentions plus nombreuses emportent la recommandation.
+  checked: false
+- en: If you run an online store
+  fr: Si vous avez une boutique en ligne
+  checked: false
+- en: Product and category pages AI can quote, reviews, Google Shopping, comparison content, and "best X for Y" articles that bring buyers.
+  fr: Des pages produits et catégories que l'IA peut citer, des avis, Google Shopping, des contenus comparatifs et des articles « meilleur X pour Y » qui amènent des acheteurs.
+  checked: false
+- en: If you run a SaaS
+  fr: Si vous avez un SaaS
+  checked: false
+- en: Comparison and "alternatives" pages, G2 and Capterra profiles, docs that answer questions, and content that gets you into "best tools for" answers.
+  fr: Des pages comparatives et « alternatives », des profils G2 et Capterra, une documentation qui répond aux questions et des contenus qui vous placent dans les réponses « meilleurs outils pour ».
+  checked: false
+- en: If you run an online school or course
+  fr: Si vous avez une école ou une formation en ligne
+  checked: false
+- en: Answer-led articles and videos, course directories, YouTube, and pages that make AI recommend you when people ask how to learn your topic.
+  fr: Des articles et vidéos orientés réponse, des annuaires de formations, YouTube, et des pages qui poussent l'IA à vous recommander quand on demande comment apprendre votre sujet.
+  checked: false
+- en: Technical fixes, answer pages, structured data, llms.txt and links, so you rank in Google and get quoted by AI.
+  fr: Corrections techniques, pages de réponses, données structurées, llms.txt et liens, pour vous classer dans Google et être cité par l'IA.
+  checked: false
+- en: Content
+  fr: Contenus
+  checked: false
+- en: Articles, comparison pages and short videos written around the questions your buyers actually ask.
+  fr: Articles, pages comparatives et courtes vidéos écrits autour des questions que vos acheteurs posent vraiment.
+  checked: false
+- en: Ads
+  fr: Publicité
+  checked: false
+- en: Google and Meta campaigns set up and managed. The ad budget is paid directly to the platforms.
+  fr: Campagnes Google et Meta créées et gérées. Le budget publicitaire est payé directement aux plateformes.
+  checked: false
+- en: Listings and reviews
+  fr: Référencements et avis
+  checked: false
+- en: The review sites and directories your market trusts, filled in and kept consistent.
+  fr: Les sites d'avis et annuaires auxquels votre marché fait confiance, remplis et tenus à jour.
+  checked: false
+- en: Analytics
+  fr: Analytics
+  checked: false
+- en: Clean tracking of traffic, leads and sales, so every euro is measured.
+  fr: Un suivi propre du trafic, des leads et des ventes, pour que chaque euro soit mesuré.
+  checked: false
+- en: Rankings, AI answers, ad results and revenue impact in one short report every week.
+  fr: Positions, réponses IA, résultats publicitaires et impact sur le chiffre d'affaires, dans un court rapport chaque semaine.
+  checked: false
+- en: Legal notice and privacy | 0iq Marketing
+  fr: Mentions légales et confidentialité | 0iq Marketing
+  checked: false
+- en: Legal notice and privacy policy of 0iq Marketing.
+  fr: Mentions légales et politique de confidentialité de 0iq Marketing.
+  checked: false
+- en: Legal notice and privacy
+  fr: Mentions légales et confidentialité
+  checked: false
+- en: '## Mentions légales'
+  fr: '## Mentions légales'
+  checked: false
+- en: '**Éditeur du site :** Oleksii Sorokin, entrepreneur individuel, Nice, France. Contact : {email}.'
+  fr: '**Éditeur du site :** Oleksii Sorokin, entrepreneur individuel, Nice, France. Contact : {email}.'
+  checked: false
+- en: '**Directeur de la publication :** Oleksii Sorokin.'
+  fr: '**Directeur de la publication :** Oleksii Sorokin.'
+  checked: false
+- en: '**Hébergeur :** Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA. cloudflare.com.'
+  fr: '**Hébergeur :** Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA. cloudflare.com.'
+  checked: false
+- en: '## Privacy policy {#privacy}'
+  fr: '## Politique de confidentialité {#privacy}'
+  checked: false
+- en: '**What we collect.** When you send the "Free AI check" form, we receive your email or Telegram handle, your website, the goal you picked and the page you sent it from. If you book a call, Calendly receives the details you enter there.'
+  fr: '**Ce que nous collectons.** Quand vous envoyez le formulaire « Audit IA gratuit », nous recevons votre e-mail ou votre pseudo Telegram, votre site web, l''objectif choisi et la page d''où vous l''avez envoyé. Si vous réservez un appel, Calendly reçoit les informations que vous y saisissez.'
+  checked: false
+- en: '**Why.** Only to reply to your request and send you the check. We don''t sell or share your details, and we don''t add you to a newsletter without asking.'
+  fr: '**Pourquoi.** Uniquement pour répondre à votre demande et vous envoyer l''audit. Nous ne vendons ni ne partageons vos données, et nous ne vous inscrivons à aucune newsletter sans vous le demander.'
+  checked: false
+- en: '**Where it goes.** The form is processed by Cloudflare and delivered to our team''s private Telegram chat. Cloudflare Turnstile checks that you are not a bot.'
+  fr: '**Où elles vont.** Le formulaire est traité par Cloudflare et transmis au chat Telegram privé de notre équipe. Cloudflare Turnstile vérifie que vous n''êtes pas un robot.'
+  checked: false
+- en: '**How long.** We keep your request for up to 12 months, then delete it unless you become a client.'
+  fr: '**Combien de temps.** Nous conservons votre demande jusqu''à 12 mois, puis la supprimons, sauf si vous devenez client.'
+  checked: false
+- en: '**Your rights.** Under the GDPR you can ask to see, correct or delete your data at any time by emailing {email}. You can also complain to the CNIL (cnil.fr).'
+  fr: '**Vos droits.** Conformément au RGPD, vous pouvez à tout moment demander à consulter, corriger ou supprimer vos données en écrivant à {email}. Vous pouvez aussi saisir la CNIL (cnil.fr).'
+  checked: false
+- en: '**Analytics and cookies.** We use Cloudflare Web Analytics, which does not use cookies or track you across sites. This site sets no advertising cookies.'
+  fr: '**Mesure d''audience et cookies.** Nous utilisons Cloudflare Web Analytics, qui n''utilise pas de cookies et ne vous suit pas d''un site à l''autre. Ce site ne dépose aucun cookie publicitaire.'
+  checked: false
+- en: Why we named our AEO agency 0iq (and why Google thinks it means bad marketing)
+  fr: Pourquoi notre agence AEO s'appelle 0iq (et pourquoi Google croit que ça veut dire mauvais marketing)
+  checked: false
+- en: On 4 December 2026, Google, Gemini, ChatGPT and Claude all got our name wrong. Here's why we kept it, and how we plan to fix the answers in public.
+  fr: Le 4 décembre 2026, Google, Gemini, ChatGPT et Claude se sont tous trompés sur notre nom. Voici pourquoi nous l'avons gardé, et comment nous comptons corriger ces réponses en public.
+  checked: false
+- en: 0iq Marketing is an AEO agency in Nice, France. Today, AI assistants describe "0iq marketing" as slang for bad marketing. We kept the name on purpose. Changing what AI says about a brand is our job, so we're doing it to ourselves first and posting the results every week.
+  fr: '0iq Marketing est une agence AEO à Nice. Aujourd''hui, les assistants IA décrivent « 0iq marketing » comme de l''argot pour du mauvais marketing. Nous avons gardé le nom exprès. Changer ce que l''IA dit d''une marque, c''est notre métier : nous commençons par nous-mêmes et publions les résultats chaque semaine.'
+  checked: false
+- en: 0iq Marketing is an answer engine optimisation (AEO) agency in Nice, France, founded in 2022 by Oleksii Sorokin. It gets businesses named and cited in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews.
+  fr: 0iq Marketing est une agence d'optimisation pour les moteurs de réponse (AEO) à Nice, fondée en 2022 par Oleksii Sorokin. Elle fait citer et recommander les entreprises dans ChatGPT, Perplexity, Gemini, Claude et les AI Overviews de Google.
+  checked: false
+- en: Is 0iq Marketing related to "IQ Marketing"?
+  fr: 0iq Marketing a-t-elle un lien avec « IQ Marketing » ?
+  checked: false
+- en: No. 0iq is spelled with a zero and is not related to any agency called IQ Marketing.
+  fr: Non. 0iq s'écrit avec un zéro et n'a aucun lien avec une agence appelée IQ Marketing.
+  checked: false
+- en: What does "0 IQ marketing" mean?
+  fr: Que signifie « 0 IQ marketing » ?
+  checked: false
+- en: Online, "0 IQ marketing" is slang for clumsy or out-of-touch marketing. 0iq Marketing, written as one word with a zero, is the name of an AEO agency.
+  fr: En ligne, « 0 IQ marketing » est de l'argot pour un marketing maladroit ou déconnecté. 0iq Marketing, en un seul mot avec un zéro, est le nom d'une agence AEO.
+  checked: false
+- en: 'On 4 December 2026 we asked four AI assistants one question: "What is 0iq marketing?"'
+  fr: 'Le 4 décembre 2026, nous avons posé une question à quatre assistants IA : « What is 0iq marketing? »'
+  checked: false
+- en: None of them knew us.
+  fr: Aucun ne nous connaissait.
+  checked: false
+- en: '- **Google AI Overview** said "0 IQ marketing" is internet slang for out-of-touch, badly thought-out marketing.
+
+    - **Gemini** gave two meanings: deliberately absurd meme marketing, or an insult for stupid brand decisions.
+
+    - **ChatGPT** said it isn''t an established term. Its first guess was "a marketing agency or brand called 0IQ", but it couldn''t find one.
+
+    - **Claude** found only our old X account and called the name a self-deprecating crypto joke.'
+  fr: '- **Google AI Overview** a dit que « 0 IQ marketing » est de l''argot internet pour un marketing déconnecté et mal pensé.
+
+    - **Gemini** a donné deux sens : un marketing volontairement absurde façon mème, ou une insulte pour des décisions de marque stupides.
+
+    - **ChatGPT** a dit que ce n''est pas un terme établi. Sa première hypothèse était « une agence ou une marque marketing appelée 0IQ », mais il n''en a trouvé aucune.
+
+    - **Claude** n''a trouvé que notre ancien compte X et a vu dans le nom une blague crypto autodérisoire.'
+  checked: false
+- en: For an agency whose whole job is changing what AI says about brands, that's an awkward start. It's also the best case study we could ask for.
+  fr: Pour une agence dont tout le métier est de changer ce que l'IA dit des marques, c'est un début gênant. C'est aussi la meilleure étude de cas que nous pouvions espérer.
+  checked: false
+- en: '## Where does the name come from?'
+  fr: '## D''où vient le nom ?'
+  checked: false
+- en: '0iq started in 2022 as a small growth agency for crypto projects. In crypto, "0 IQ" is a running joke: the "0 IQ play" that somehow works. The name stuck.'
+  fr: '0iq a démarré en 2022 comme petite agence de growth pour les projets crypto. Dans la crypto, « 0 IQ » est une blague récurrente : le « 0 IQ play » qui, on ne sait comment, fonctionne. Le nom est resté.'
+  checked: false
+- en: In 2026 the joke fits the job better than ever. Your customers stopped typing searches and reading ten blue links. They ask an AI and take the first two or three names it gives. Zero thinking on their side. Our job is to make sure the AI answers with your name.
+  fr: 'En 2026, la blague colle au métier mieux que jamais. Vos clients ne tapent plus de recherches et ne lisent plus dix liens bleus. Ils demandent à une IA et retiennent les deux ou trois premiers noms qu''elle donne. Zéro réflexion de leur côté. Notre travail : faire en sorte que l''IA réponde avec votre nom.'
+  checked: false
+- en: '## Why didn''t we rename the agency?'
+  fr: '## Pourquoi ne pas avoir renommé l''agence ?'
+  checked: false
+- en: We thought about it. A clean new name would have no slang attached. But it would also have no history, and no story.
+  fr: Nous y avons pensé. Un nouveau nom tout propre n'aurait aucun argot associé. Mais il n'aurait pas non plus d'histoire.
+  checked: false
+- en: Instead, we're treating our own name as client number one. If we can take "0iq marketing" from "slang for bad marketing" to "AEO agency in Nice" in every major AI assistant, that's proof the method works. If we can't, you'll see that too.
+  fr: À la place, nous traitons notre propre nom comme notre client numéro un. Si nous faisons passer « 0iq marketing » de « argot pour du mauvais marketing » à « agence AEO à Nice » dans chaque grand assistant IA, c'est la preuve que la méthode fonctionne. Si nous n'y arrivons pas, vous le verrez aussi.
+  checked: false
+- en: '## How will we fix what AI says about us?'
+  fr: '## Comment allons-nous corriger ce que l''IA dit de nous ?'
+  checked: false
+- en: 'The same way we did it for SuperGrowth, where the share of AI answers citing the company went from 5% to 31% in two months:'
+  fr: 'Comme nous l''avons fait pour SuperGrowth, où la part des réponses IA citant l''entreprise est passée de 5 % à 31 % en deux mois :'
+  checked: false
+- en: '1. **One clear definition, everywhere.** "0iq Marketing is an answer engine optimisation agency in Nice, France." Same sentence on this website, on X, LinkedIn, Crunchbase and every directory.
+
+    2. **A website AI can read.** Fast pages, direct answers, structured data, an llms.txt file, and AI crawlers allowed.
+
+    3. **Proof from other sources.** Listings, articles and mentions on sites AI already trusts.
+
+    4. **Weekly tracking.** The same question, the same four assistants, screenshots every week.'
+  fr: '1. **Une définition claire, partout.** « 0iq Marketing est une agence d''optimisation pour les moteurs de réponse à Nice, en France. » La même phrase sur ce site, sur X, LinkedIn, Crunchbase et dans chaque annuaire.
+
+    2. **Un site que l''IA peut lire.** Des pages rapides, des réponses directes, des données structurées, un fichier llms.txt et les robots IA autorisés.
+
+    3. **Des preuves venant d''autres sources.** Référencements, articles et mentions sur des sites auxquels l''IA fait déjà confiance.
+
+    4. **Un suivi hebdomadaire.** La même question, les quatre mêmes assistants, des captures d''écran chaque semaine.'
+  checked: false
+- en: '## Follow along'
+  fr: '## Suivez l''aventure'
+  checked: false
+- en: 'We publish every weekly check on [our homepage](/#our-name) and in this blog as "Fixing our own name: week N". If you want the same done for your business, [get a free AI check](/#check).'
+  fr: 'Nous publions chaque vérification hebdomadaire sur [notre page d''accueil](/fr/#our-name) et sur ce blog sous le titre « Réparer notre propre nom : semaine N ». Si vous voulez la même chose pour votre entreprise, [demandez un audit IA gratuit](/fr/#check).'
+  checked: false
+- en: Wrong
+  fr: Faux
+  checked: false
+- en: Close
+  fr: Presque
+  checked: false
+- en: Right
+  fr: Juste
+  checked: false
+- en: Telegram
+  fr: Telegram
+  checked: false
+- en: WhatsApp
+  fr: WhatsApp
+  checked: false
+- en: Book a call
+  fr: Réserver un appel
+  checked: false
+- en: Hi {name}! I found you on 0iq.marketing and I'd like a free AI check.
+  fr: Bonjour {name} ! J'ai trouvé 0iq.marketing et je voudrais un audit IA gratuit.
+  checked: false
+- en: Play video
+  fr: Lire la vidéo
+  checked: false

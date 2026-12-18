@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% block main %}
+<section class="band" style="padding-bottom:0">
+  <div class="wrap">
+    <h1>{{ p.h1 }}</h1>
+    <p class="lede">{{ p.lede }}</p>
+  </div>
+</section>
+<section class="band" style="padding-top:28px">
+  <div class="wrap">
+    <nav class="row small" aria-label="FAQ topics">{% for g in p.groups %}<a class="btn" style="min-height:38px;padding:0 14px" href="#{{ g.id }}">{{ g.h2 }}</a>{% endfor %}</nav>
+  </div>
+</section>
+{% for g in p.groups %}
+<section class="band" id="{{ g.id }}" style="padding-top:0" aria-labelledby="{{ g.id }}-h">
+  <div class="wrap faq">
+    <h2 id="{{ g.id }}-h">{{ g.h2 }}</h2>
+    <div>{% for i in g['items'] %}<div class="qa"><h3>{{ i.q }}</h3><p>{{ i.a }}</p></div>{% endfor %}</div>
+  </div>
+</section>
+{% endfor %}
+{{ m.form('faq') }}
+{% endblock %}

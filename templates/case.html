@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% import "macros.html" as m with context %}
+{% block main %}
+<section class="band">
+  <div class="wrap">
+    <p class="small"><a href="{{ L }}/">0iq Marketing</a> / {{ c.crumb }}</p>
+    <h1 style="margin-top:14px;max-width:16em">{{ c.h1 }}</h1>
+    <p class="lede">{{ c.lede }}</p>
+  </div>
+</section>
+
+<section class="band dark" aria-labelledby="res-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="res-h">{{ c.results.h2 }}</h2>
+      <div class="stats">{% for s in c.results.stats %}<div class="stat"><b>{{ s.n }}</b><span class="soft">{{ s.t }}</span></div>{% endfor %}</div>
+    </div>
+    <div>
+      <h3>{{ c.results.chart_h }}</h3>
+      {{ m.bars(c.results) }}
+      <p class="soft small" style="margin-top:14px">{{ c.results.chart_note }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="ctx-h">
+  <div class="wrap two">
+    <h2 id="ctx-h">{{ c.context.h2 }}</h2>
+    <p class="big" style="margin-top:0">{{ c.context.text }}</p>
+  </div>
+</section>
+
+{{ m.do(c.did['items'], c.did.h2) }}
+
+<section class="band cyan" aria-labelledby="tk-h">
+  <div class="wrap two">
+    <h2 id="tk-h">{{ c.takeaway.h2 }}</h2>
+    <div>
+      <p class="big" style="margin-top:0">{{ c.takeaway.text }}</p>
+      <p style="margin-top:22px"><a class="btn main" href="#check">{{ t.nav.cta }}</a></p>
+    </div>
+  </div>
+</section>
+{{ m.form('case') }}
+{% endblock %}

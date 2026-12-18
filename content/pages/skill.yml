@@ -1,0 +1,45 @@
+slug: free-aeo-skill
+title: Free Web3 AEO Checker for Claude | Check how AI sees your project | 0iq
+meta: Free, open-source Claude skill that checks whether ChatGPT, Perplexity, Gemini and Claude can find, trust and cite your crypto, DeFi or fintech project. Install in one command.
+kicker: Free tool · Open source · MIT
+h1: Does AI name your project, or your competitor?
+lede: >-
+  Web3 AEO Checker is a free Claude skill. It audits how ChatGPT, Perplexity, Gemini
+  and Claude see your crypto, DeFi or fintech project, and tells you what to fix first.
+github: https://github.com/mmweb3/web3-aeo-checker
+github_cta: Get it on GitHub
+install_h: Install in one command
+install_cmd: npx skills add mmweb3/web3-aeo-checker
+install_alt: Or copy the folder into ~/.claude/skills. Then ask Claude
+prompt: Run a web3 AEO check on https://yourproject.xyz, token XYZ on Ethereum
+checks_h: What it checks
+checks:
+  - title: AI crawler access
+    text: Whether GPTBot, ClaudeBot, PerplexityBot and Google-Extended can reach your site and docs, and whether pages render without JavaScript.
+  - title: Web3 footprint
+    text: Presence and consistency on CoinGecko, CoinMarketCap, DefiLlama, L2BEAT, block explorers, GitHub, audit reports and Wikidata.
+  - title: Trust signals
+    text: "Licences, MiCA status, audits, proof of reserves and team details: what AI looks for when someone asks \"is it safe?\"."
+  - title: Token facts
+    text: A ready-to-paste llms.txt "Key facts" block and structured data, built only from facts you confirm.
+  - title: AI answer test
+    text: 15 real buyer questions (crypto or fintech set). See your mention rate, who AI names instead and which sources it cites.
+  - title: One-page report
+    text: "A 0-100 score, the top 3 fixes and your footprint gaps, with every finding labelled Confirmed, Likely or Hypothesis."
+who_h: Built for
+who: Exchanges, wallets, DeFi protocols, L1 and L2 chains, launchpads, neobanks, EMIs and payment providers.
+diy_h: Want it done for you?
+diy: >-
+  The skill shows what is missing. We fix it: docs rewritten as answers, listings,
+  distribution and weekly tracking of what AI says. Our crypto client went from 0% to 61%
+  of AI answers on its main question.
+diy_cta: Get a free AI visibility check
+crypto_link: Crypto & Web3 services →
+credit: Fork of best-aeo-skill (MIT) with a web3 and fintech layer by 0iq Marketing.
+faq:
+  - q: Is the Web3 AEO Checker really free?
+    a: Yes. It is open source under the MIT licence. You need Claude (Claude Code or the Claude app with skills) to run it. There is no paid tier and no sign-up.
+  - q: Does it query ChatGPT and Perplexity for me?
+    a: No. Claude audits your site and footprint itself. For the AI answer test it gives you the questions, you paste the answers from each assistant back, and it scores them.
+  - q: Does it work for projects that are not crypto?
+    a: Yes. The site audit works for any website. The web3 footprint and token facts steps apply to crypto, DeFi and fintech projects.

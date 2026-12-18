@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="band">
+  <div class="wrap">
+    <article class="post">
+      <p class="small"><a href="{{ L }}/blog/">{{ t.blog.h1 }}</a></p>
+      <h1>{{ post.title }}</h1>
+      <div class="meta">
+        {% if author.photo %}<img src="{{ author.photo }}" alt="" width="40" height="40">{% endif %}
+        <span><b>{{ post.author }}</b>, {{ author.role }}</span>
+        <span>{{ t.blog.published }} {{ post.date_h }}{% if post.updated != post.date %} · {{ t.blog.updated }} {{ post.updated_h }}{% endif %}</span>
+      </div>
+      {% if post.cover %}<img class="cover" src="{{ post.cover }}" alt="{{ post.cover_alt or '' }}" fetchpriority="high" style="margin-bottom:26px">{% endif %}
+      <div class="tldr"><p><b>{{ t.blog.short_answer }}</b> {{ post.tldr }}</p></div>
+      {% if post.yt %}<figure class="yt" data-id="{{ post.yt }}">
+        <button type="button" aria-label="{{ t.video.play }}: {{ post.video_title or post.title }}">
+          <img src="https://i.ytimg.com/vi/{{ post.yt }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <span class="yt-play" aria-hidden="true"></span>
+        </button>
+        {% if post.video_title %}<figcaption>{{ post.video_title }}</figcaption>{% endif %}
+      </figure>
+      <script>document.querySelectorAll('.yt button').forEach(b=>b.addEventListener('click',()=>{const f=b.parentNode,i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+f.dataset.id+'?autoplay=1&rel=0';i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.title=b.getAttribute('aria-label');b.replaceWith(i)}))</script>{% endif %}
+      {{ post.html|safe }}
+      {% if post.faq %}<h2>{{ t.blog.faq }}</h2>{% for i in post.faq %}<h3 style="margin-top:22px">{{ i.q }}</h3><p style="margin-top:8px">{{ i.a }}</p>{% endfor %}{% endif %}
+      <div class="tldr" style="margin-top:36px"><p><b>{{ t.blog.cta_bold }}</b> <a href="{{ L }}/#check">{{ t.blog.cta_link }}</a>. {{ t.blog.cta_text }}</p></div>
+    </article>
+  </div>
+</section>
+{% endblock %}

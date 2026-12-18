@@ -1,0 +1,37 @@
+slug: crypto
+nav: Crypto
+card: Crypto & Web3
+card_text: Get recommended when crypto-curious people ask AI which service or product to use. DEXs, chains, DeFi, wallets, launchpads and exchanges.
+card_link:
+  text: "Case study: 5% → 31% of AI answers"
+  href: /case/supergrowth/
+card_points:
+  - Visibility in AI answers
+  - CoinGecko, DefiLlama and 100+ listings
+  - Crypto PR and 20+ channels
+  - "Proven: 5% → 31% in two months"
+price_key: crypto
+title: AEO for crypto and Web3 projects | Get recommended by AI | 0iq
+meta: 0iq Marketing gets crypto and Web3 projects named in ChatGPT, Perplexity and Google AI answers. Case study 5% to 31% of AI answers in two months. Monthly from {crypto}.
+h1: Get your protocol recommended when people ask AI.
+lede: >-
+  Users, investors and founders now ask ChatGPT and Perplexity things like "best DEX
+  on Base" or "who can help us grow TVL". AI names a few projects. We make it name yours.
+problem: >-
+  AI assistants build crypto answers from docs, data sites, listings, articles and
+  forum threads they trust. Projects with thin docs, missing listings and no third-party
+  coverage are left out, however good the product is.
+do:
+  - title: AI visibility audit
+    text: We pick 15 questions your users and partners ask, and check who ChatGPT, Perplexity, Gemini and Google AI recommend today.
+  - title: Site and docs as answers
+    text: Key pages and docs rewritten as direct answers, plus structured data and an llms.txt file so AI can read and quote you.
+  - title: Listings
+    text: CoinGecko, CoinMarketCap, DefiLlama, DappRadar, ecosystem pages and 100+ relevant directories, filled in and kept consistent.
+  - title: Distribution
+    text: Posts on 20+ channels including Medium, Substack, Mirror, Telegram and X, each pointing back to your site.
+  - title: Crypto PR
+    text: Articles and mentions in crypto media that AI assistants already cite.
+  - title: Weekly tracking
+    text: The same questions every week, with screenshots and your share of answers next to competitors.
+case: true

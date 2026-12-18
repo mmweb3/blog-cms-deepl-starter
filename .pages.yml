@@ -1,0 +1,579 @@
+# Pages CMS (https://app.pagescms.org): what can be edited and how.
+# Every text, price, picture and link on the site is here.
+
+media:
+  input: static/img
+  output: /img
+
+settings:
+  content:
+    merge: true   # never delete data that a form doesn't show
+
+components:
+  qa:
+    type: object
+    fields:
+      - { name: q, label: Question, type: string, required: true }
+      - { name: a, label: Answer, type: text, required: true }
+  title_text:
+    type: object
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: text, label: Text, type: text }
+  price_key:
+    type: select
+    options:
+      values:
+        - { value: audit, label: AI visibility audit }
+        - { value: fixes, label: Website fixes or new website }
+        - { value: landing, label: Landing page }
+        - { value: maps_ads, label: Google Maps ads }
+        - { value: local, label: Local business monthly }
+        - { value: online, label: Online business monthly }
+        - { value: crypto, label: Crypto & Web3 monthly }
+
+content:
+  # ───────────────────────── BLOG ─────────────────────────
+  - name: blog
+    label: Blog posts
+    type: collection
+    path: content/blog
+    filename: "{primary}.md"
+    view:
+      fields: [title, date, author, draft]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: seo_title, label: SEO title (optional), description: "The title Google shows, up to 60 characters. Empty = the article title.", type: string }
+      - { name: description, label: SEO description, description: "140-160 characters. Shown in Google, in AI answers, in the blog list and when the link is shared.", type: text, required: true }
+      - { name: date, label: Published, type: date, required: true }
+      - { name: updated, label: Updated, description: "Change it when you edit the article.", type: date }
+      - name: author
+        label: Author
+        required: true
+        default: Oleksii Sorokin
+        type: select
+        options: { values: [Oleksii Sorokin, Eliott Néméjanski] }
+      - { name: draft, label: Draft (hide from the site), description: "Off = the post goes live about 3-5 minutes after Save. Switch on to hide an unfinished post.", type: boolean, default: false }
+      - { name: cover, label: Main picture (top of the article and when shared), type: image }
+      - { name: cover_alt, label: Main picture alt text, description: "Describe what the picture shows, in one sentence. Google and blind readers use it.", type: string }
+      - name: pictures
+        label: Pictures inside the article
+        description: "Add pictures here, then write {picture 1}, {picture 2}... on its own line in the article where each one goes."
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Picture, type: image }
+          - { name: alt, label: Alt text, description: "What the picture shows, in one sentence.", type: string }
+          - { name: caption, label: Caption under the picture (optional), type: string }
+      - { name: tldr, label: Short answer, description: "2-3 lines at the top. AI assistants quote this.", type: text, required: true }
+      - { name: faq, label: Questions at the end (optional), component: qa, list: true }
+      - { name: video, label: YouTube video link (optional), description: "Paste the YouTube link. The video shows under the short answer and Google gets its details.", type: string }
+      - { name: video_title, label: Video title, type: string }
+      - { name: video_description, label: Video description (the SEO text), type: text }
+      - { name: video_transcript, label: Video transcript (the voiceover text), type: text }
+      - { name: video_date, label: Date the video was published on YouTube, type: date }
+      - { name: body, label: Article, description: "Pictures: use the image button in the toolbar; they fit the column automatically.", type: rich-text }
+
+  # ───────────────────────── PAGES ─────────────────────────
+  - name: pages
+    label: Pages
+    type: group
+    items:
+      - name: home
+        label: Home page
+        type: file
+        path: content/pages/home.yml
+        fields:
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Big headline, type: string }
+          - { name: lede, label: Line under the animation, type: string }
+          - name: engines
+            label: AI logos under the animation
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Name, type: string }
+              - name: icon
+                label: Logo
+                type: select
+                options: { values: [chatgpt, claude, gemini, perplexity, google] }
+          - { name: hero_gif, label: Animation (GIF), type: image }
+          - { name: hero_still, label: Still picture (for people who turn off animations), type: image }
+          - { name: hero_gif_fr, label: Animation on the French site (GIF), type: image }
+          - { name: hero_still_fr, label: Still picture on the French site, type: image }
+          - { name: gif_alt, label: Description of the animation (for blind users and Google), type: text }
+          - name: who
+            label: "Block: What is 0iq Marketing"
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: link, label: Link text to About, type: string }
+              - { name: image, label: Picture under the heading (optional), type: image }
+              - { name: image_alt, label: Short description of the picture, type: string }
+          - name: competitors
+            label: "Block: Your competitors are already doing it"
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: n, label: Big number (yellow card), type: string }
+              - { name: t, label: Text under the number, type: text }
+              - { name: src, label: Source name, type: string }
+              - { name: src_url, label: Source link, type: string }
+              - name: stats
+                label: Other numbers
+                type: object
+                list: true
+                fields:
+                  - { name: n, label: Number, type: string }
+                  - { name: t, label: Text, type: text }
+                  - { name: src, label: Source, type: string }
+          - name: how
+            label: "Block: How we do it"
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: steps, label: Steps, component: title_text, list: true }
+          - name: services
+            label: "Block: Who we work with and what it costs (also on service pages)"
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: button, label: Yellow button text, type: string }
+          - name: case
+            label: "Block: Case in two lines"
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: link, label: Button text, type: string }
+          - { name: team_h2, label: "Block: Team heading", type: string }
+          - name: show
+            label: Show or hide blocks
+            type: object
+            fields:
+              - { name: who, label: What is 0iq Marketing, type: boolean }
+              - { name: competitors, label: Your competitors are already doing it, type: boolean }
+              - { name: how, label: How we do it, type: boolean }
+              - { name: services, label: Who we work with and what it costs, type: boolean }
+              - { name: case, label: Case in two lines, type: boolean }
+              - { name: tracker, label: "Fixing our own name (table)", type: boolean }
+              - { name: team, label: Team, type: boolean }
+
+      - name: local
+        label: "Service: Local business"
+        type: file
+        path: content/pages/local.yml
+        fields:
+          - { name: slug, label: Page address, type: string, readonly: true }
+          - { name: card, label: Service name, type: string }
+          - { name: nav, label: Short name, type: string }
+          - { name: price_key, label: Price shown ("from"), component: price_key }
+          - { name: card_text, label: Card text (home and price block), type: text }
+          - { name: card_points, label: Card bullet points, type: string, list: true }
+          - name: card_link
+            label: Extra link on the card (optional)
+            type: object
+            fields:
+              - { name: text, label: Link text, type: string }
+              - { name: href, label: Link address, type: string }
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Big headline, type: string }
+          - { name: lede, label: Text under the headline, type: text }
+          - { name: problem, label: "Block: Why you're not getting picked", type: text }
+          - { name: examples, label: "Block: What it looks like for your business (optional)", component: title_text, list: true }
+          - { name: do, label: "Block: What we can do for you", component: title_text, list: true }
+          - { name: case, label: Show the SuperGrowth case block, type: boolean }
+
+      - name: crypto
+        label: "Service: Crypto & Web3"
+        type: file
+        path: content/pages/crypto.yml
+        fields:
+          - { name: slug, label: Page address, type: string, readonly: true }
+          - { name: card, label: Service name, type: string }
+          - { name: nav, label: Short name, type: string }
+          - { name: price_key, label: Price shown ("from"), component: price_key }
+          - { name: card_text, label: Card text (home and price block), type: text }
+          - { name: card_points, label: Card bullet points, type: string, list: true }
+          - name: card_link
+            label: Extra link on the card (optional)
+            type: object
+            fields:
+              - { name: text, label: Link text, type: string }
+              - { name: href, label: Link address, type: string }
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Big headline, type: string }
+          - { name: lede, label: Text under the headline, type: text }
+          - { name: problem, label: "Block: Why you're not getting picked", type: text }
+          - { name: examples, label: "Block: What it looks like for your business (optional)", component: title_text, list: true }
+          - { name: do, label: "Block: What we can do for you", component: title_text, list: true }
+          - { name: case, label: Show the SuperGrowth case block, type: boolean }
+
+      - name: online
+        label: "Service: Online business"
+        type: file
+        path: content/pages/online.yml
+        fields:
+          - { name: slug, label: Page address, type: string, readonly: true }
+          - { name: card, label: Service name, type: string }
+          - { name: nav, label: Short name, type: string }
+          - { name: price_key, label: Price shown ("from"), component: price_key }
+          - { name: card_text, label: Card text (home and price block), type: text }
+          - { name: card_points, label: Card bullet points, type: string, list: true }
+          - name: card_link
+            label: Extra link on the card (optional)
+            type: object
+            fields:
+              - { name: text, label: Link text, type: string }
+              - { name: href, label: Link address, type: string }
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Big headline, type: string }
+          - { name: lede, label: Text under the headline, type: text }
+          - { name: problem, label: "Block: Why you're not getting picked", type: text }
+          - { name: examples, label: "Block: What it looks like for your business (optional)", component: title_text, list: true }
+          - { name: do, label: "Block: What we can do for you", component: title_text, list: true }
+          - { name: case, label: Show the SuperGrowth case block, type: boolean }
+
+      - name: pricing
+        label: Pricing page
+        type: file
+        path: content/pages/pricing.yml
+        fields:
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Headline, type: string }
+          - { name: lede, label: Text under the headline, type: text }
+          - name: groups
+            label: Price groups
+            type: object
+            list: true
+            fields:
+              - { name: h2, label: Group heading, type: string }
+              - name: items
+                label: Offers
+                type: object
+                list: true
+                fields:
+                  - { name: name, label: Name, type: string }
+                  - { name: key, label: Price (from Site settings → Prices). Empty = free, component: price_key }
+                  - { name: price, label: Text instead of a price (e.g. Free), type: string }
+                  - { name: unit, label: "After the price (e.g. / month)", type: string }
+                  - { name: text, label: One-line summary, type: string }
+                  - { name: includes, label: What's included, type: string, list: true }
+                  - { name: note, label: Small note, type: string }
+          - { name: notes, label: Small print at the bottom, type: text }
+
+      - name: case
+        label: SuperGrowth case page
+        type: file
+        path: content/pages/case.yml
+        fields:
+          - { name: slug, label: Page address, type: string, readonly: true }
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: published, label: Published, type: date }
+          - { name: crumb, label: Short name (breadcrumb), type: string }
+          - { name: h1, label: Headline, type: string }
+          - { name: lede, label: Text under the headline, type: text }
+          - { name: short_h2, label: Heading of the short case block on the Crypto page, type: string }
+          - name: results
+            label: Results
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - name: stats
+                label: Numbers
+                type: object
+                list: true
+                fields:
+                  - { name: n, label: Number, type: string }
+                  - { name: t, label: Text, type: string }
+              - { name: chart_h, label: Chart heading, type: string }
+              - name: bars
+                label: Chart bars
+                type: object
+                list: true
+                fields:
+                  - { name: label, label: Label, type: string }
+                  - { name: value, label: "Value, %", type: number }
+                  - { name: us, label: Highlight in blue, type: boolean }
+              - { name: chart_note, label: Note under the chart, type: text }
+          - name: context
+            label: The client
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+          - name: did
+            label: What we did
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: items, label: Steps, component: title_text, list: true }
+          - name: takeaway
+            label: What it means for you
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+
+      - name: about
+        label: About page
+        type: file
+        path: content/pages/about.yml
+        fields:
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Headline, type: string }
+          - { name: lede, label: Text under the headline, type: text }
+          - name: story
+            label: Our story
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: paragraphs, label: Paragraphs, type: text, list: true }
+              - { name: name_link, label: Link text to the blog post about the name, type: string }
+          - name: facts
+            label: Key facts
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - name: items
+                label: Facts
+                type: object
+                list: true
+                fields:
+                  - { name: label, label: Label, type: string }
+                  - { name: value, label: Value, type: string }
+          - { name: team_h2, label: Team heading (team itself is in Site settings), type: string }
+          - { name: contacts_h2, label: Contacts heading, type: string }
+
+      - name: faq
+        label: FAQ page
+        type: file
+        path: content/pages/faq.yml
+        fields:
+          - { name: title, label: Browser tab and Google title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Headline, type: string }
+          - { name: lede, label: Text under the headline, type: text }
+          - name: groups
+            label: Topics
+            type: object
+            list: true
+            fields:
+              - { name: h2, label: Topic heading, type: string }
+              - { name: id, label: "Anchor (no spaces; service pages link to local, crypto, online, pricing)", type: string }
+              - { name: items, label: Questions, component: qa, list: true }
+
+      - name: legal
+        label: Legal notice and privacy
+        type: file
+        path: content/pages/legal.md
+        fields:
+          - { name: title, label: Browser tab title, type: string }
+          - { name: meta, label: Google description, type: text }
+          - { name: h1, label: Headline, type: string }
+          - { name: body, label: Text, description: "{email} becomes the contact email.", type: rich-text }
+
+  # ───────────────────────── FRENCH ─────────────────────────
+  - name: french
+    label: Français (French version)
+    type: group
+    items:
+      - name: translations
+        label: Traductions / Translations
+        type: file
+        path: content/fr/translations.yml
+        fields:
+          - name: entries
+            label: "English → French. Correct the French text, tick Checked when proofread."
+            description: "New or changed English texts are translated automatically when the site is built."
+            type: object
+            list: true
+            fields:
+              - { name: en, label: English, type: text, readonly: true }
+              - { name: fr, label: Français, type: text }
+              - { name: checked, label: Checked by Eliott, type: boolean }
+
+  # ───────────────────────── SETTINGS ─────────────────────────
+  - name: settings
+    label: Site settings
+    type: group
+    items:
+      - name: site
+        label: Prices, contacts, team, tracker
+        type: file
+        path: content/site.yml
+        fields:
+          - name: prices
+            label: Prices in euros (change once, updates everywhere)
+            description: "In any text write {audit}, {fixes}, {landing}, {maps_ads}, {local}, {online} or {crypto} to show the price."
+            type: object
+            fields:
+              - { name: audit, label: AI visibility audit, type: number }
+              - { name: fixes, label: Website fixes or new website, type: number }
+              - { name: landing, label: Landing page, type: number }
+              - { name: maps_ads, label: "Google Maps ads, per month", type: number }
+              - { name: local, label: "Local business, per month", type: number }
+              - { name: online, label: "Online business, per month", type: number }
+              - { name: crypto, label: "Crypto & Web3, per month", type: number }
+          - name: tracker
+            label: '"Fixing our own name" table (update every Monday)'
+            type: object
+            fields:
+              - { name: checked, label: Last checked, type: date }
+              - name: rows
+                label: Rows
+                type: object
+                list: true
+                fields:
+                  - { name: engine, label: AI assistant, type: string }
+                  - { name: said, label: What it says, type: text }
+                  - name: status
+                    label: Status
+                    type: select
+                    options: { values: [Wrong, Close, Right] }
+          - name: team
+            label: Team
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Name, type: string }
+              - { name: role, label: Role, type: string }
+              - { name: bio, label: Short bio, type: text }
+              - { name: photo, label: Photo, type: image }
+              - { name: telegram, label: Telegram link (e.g. https://t.me/name), type: string }
+              - { name: whatsapp, label: "WhatsApp number with country code (e.g. +33612345678)", type: string }
+              - { name: calendly, label: Book a call link (Calendly), type: string }
+              - { name: linkedin, label: LinkedIn link, type: string }
+          - { name: email, label: Email, type: string }
+          - { name: telegram, label: Telegram link (empty = hidden), type: string }
+          - { name: x, label: X link, type: string }
+          - { name: linkedin, label: LinkedIn link, type: string }
+          - { name: calendly, label: Calendly link (Book a call button), type: string }
+          - { name: name, label: Company name, type: string }
+          - { name: tagline, label: Tagline, type: string }
+          - { name: description, label: Company description (Google, AI, llms.txt), type: text }
+          - { name: founded, label: Founded (YYYY-MM), type: string }
+          - { name: city, label: City, type: string }
+          - { name: country, label: Country, type: string }
+          - { name: og_image, label: Picture shown when the site is shared, type: image }
+          - { name: updated, label: '"Updated" date in the footer', type: date }
+          - { name: url, label: Website address, type: string, readonly: true }
+
+      - name: ui
+        label: Menu, buttons, form, footer
+        type: file
+        path: content/ui.yml
+        fields:
+          - name: nav
+            label: Menu
+            type: object
+            fields:
+              - { name: services, label: Services, type: string }
+              - { name: pricing, label: Pricing, type: string }
+              - { name: case, label: Case study, type: string }
+              - { name: about, label: About, type: string }
+              - { name: faq, label: FAQ, type: string }
+              - { name: blog, label: Blog, type: string }
+              - { name: menu, label: Mobile menu button (for screen readers), type: string }
+              - { name: cta, label: Main button, type: string }
+          - name: form
+            label: Form
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: book, label: Calendly button, type: string }
+              - { name: write, label: Request button, type: string }
+              - { name: contact, label: "Field 1: contact", type: string }
+              - { name: contact_ph, label: "Field 1: example text", type: string }
+              - { name: website, label: "Field 2: website", type: string }
+              - { name: website_ph, label: "Field 2: example text", type: string }
+              - { name: goal, label: "Field 3: goal", type: string }
+              - { name: goals, label: "Field 3: options", type: string, list: true }
+              - { name: send, label: Send button, type: string }
+              - { name: privacy, label: Privacy line, type: string }
+              - { name: privacy_link, label: Privacy link text, type: string }
+              - { name: sending, label: While sending, type: string }
+              - { name: thanks, label: After sending, type: string }
+              - { name: error, label: On error (email is added after), type: string }
+          - name: common
+            label: Buttons and small words
+            type: object
+            fields:
+              - { name: from, label: '"from" before prices', type: string }
+              - { name: per_month, label: '"/ month" after prices', type: string }
+              - { name: free, label: Free, type: string }
+              - { name: see_more, label: Card button to a service page, type: string }
+              - { name: get_free, label: Button on free offers, type: string }
+              - { name: ask, label: Button on paid offers, type: string }
+              - { name: all_prices, label: Link to the pricing page, type: string }
+              - { name: read_case, label: Button to the case page, type: string }
+          - name: segment
+            label: Service pages
+            type: object
+            fields:
+              - { name: get_check, label: Main button, type: string }
+              - { name: see_prices, label: Second button, type: string }
+              - { name: problem, label: '"Why not picked" heading', type: string }
+              - { name: examples, label: '"Examples" heading', type: string }
+              - { name: do, label: '"What we do" heading', type: string }
+              - { name: faq, label: Link to the FAQ, type: string }
+          - name: tracker
+            label: '"Fixing our own name" block'
+            type: object
+            fields:
+              - { name: h2, label: Heading, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: cols, label: Table columns, type: string, list: true }
+              - { name: goal, label: Line under the table (date is added after), type: string }
+              - { name: blog_link, label: Link to the blog, type: string }
+          - name: blog
+            label: Blog pages
+            type: object
+            fields:
+              - { name: title, label: Browser tab title, type: string }
+              - { name: meta, label: Google description, type: text }
+              - { name: h1, label: Headline, type: string }
+              - { name: lede, label: Text under the headline, type: text }
+              - { name: short_answer, label: '"Short answer:" label', type: string }
+              - { name: published, label: '"Published"', type: string }
+              - { name: updated, label: '"Updated"', type: string }
+              - { name: faq, label: FAQ heading in articles, type: string }
+              - { name: cta_bold, label: "Box at the end: bold text", type: string }
+              - { name: cta_link, label: "Box at the end: link text", type: string }
+              - { name: cta_text, label: "Box at the end: text", type: string }
+          - name: not_found
+            label: Page not found (404)
+            type: object
+            fields:
+              - { name: title, label: Browser tab title, type: string }
+              - { name: h1, label: Headline, type: string }
+              - { name: lede, label: Text, type: string }
+              - { name: home, label: Home button, type: string }
+          - name: team
+            label: Team contact buttons
+            type: object
+            fields:
+              - { name: telegram, label: Telegram button, type: string }
+              - { name: whatsapp, label: WhatsApp button, type: string }
+              - { name: book, label: Book a call button, type: string }
+              - { name: message, label: "First message in Telegram and WhatsApp ({name} = first name)", type: string }
+          - name: footer
+            label: Footer
+            type: object
+            fields:
+              - { name: tagline, label: Line under the logo, type: string }
+              - { name: company, label: '"Company" column', type: string }
+              - { name: contact, label: '"Contact" column', type: string }
+              - { name: legal, label: Legal link, type: string }
+              - { name: updated, label: '"Updated" word', type: string }
